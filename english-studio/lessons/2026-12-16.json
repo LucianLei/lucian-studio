@@ -1,0 +1,169 @@
+{
+  "day": 1,
+  "topic": "How AI Can Improve Our Daily Lives",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "AI can help people organize information, automate repetitive tasks, and make better use of their time. However, people still need to check whether AI-generated information is reliable.",
+    "zh": "人工智能可以帮助人们整理信息、自动化重复任务并更有效地利用时间，但仍需核实生成的信息。",
+    "source": "教学改写：不作为已核实的新闻报道",
+    "url": "",
+    "question": "How does AI help you in your daily work?"
+  },
+  "words": [
+    [
+      "improve",
+      "/ɪmˈpruːv/",
+      "v. 改善",
+      "improve efficiency",
+      "AI can help me improve my work efficiency."
+    ],
+    [
+      "efficient",
+      "/ɪˈfɪʃənt/",
+      "adj. 高效的",
+      "an efficient way",
+      "This is a more efficient way to learn English."
+    ],
+    [
+      "productive",
+      "/prəˈdʌktɪv/",
+      "adj. 富有成效的",
+      "a productive day",
+      "I had a productive day at work."
+    ],
+    [
+      "automate",
+      "/ˈɔtəmeɪt/",
+      "v. 自动化",
+      "automate tasks",
+      "I use AI to automate repetitive tasks."
+    ],
+    [
+      "feature",
+      "/ˈfiːtʃər/",
+      "n. 功能",
+      "a useful feature",
+      "This app has a useful feature."
+    ],
+    [
+      "enhance",
+      "/ɪnˈhæns/",
+      "v. 增强",
+      "enhance the experience",
+      "Technology can enhance the customer experience."
+    ],
+    [
+      "adapt",
+      "/əˈdæpt/",
+      "v. 适应",
+      "adapt to change",
+      "We need to adapt to new technology."
+    ],
+    [
+      "reliable",
+      "/rɪˈlaɪəbəl/",
+      "adj. 可靠的",
+      "reliable information",
+      "We should check whether the information is reliable."
+    ]
+  ],
+  "phrases": [
+    "Make use of — 利用 · I make use of AI to organize my ideas.",
+    "Save time — 节省时间 · This tool helps me save time.",
+    "Keep up with — 跟上 · It's important to keep up with new technology.",
+    "A game changer — 带来重大改变的事物",
+    "Work smarter, not harder — 更聪明地工作"
+  ],
+  "listening": {
+    "title": "VOA Learning English — Discussing Artificial Intelligence, Part 1 (此前报告推荐，链接尚待复核)",
+    "url": "https://www.youtube.com/watch?v=BYDlv5Uosrc",
+    "questions": [
+      "What is the main topic of the video?",
+      "What is one question the speaker asks the AI?",
+      "What does the AI suggest in its response?",
+      "What new English expression did you learn?"
+    ]
+  },
+  "speaking": {
+    "task": "Introduce a useful AI tool to a colleague. Speak for 60–120 seconds: introduction, experience, benefits, opinion.",
+    "questions": [
+      "What AI tools do you use every day?",
+      "How often do you use them?",
+      "How does AI help you at work?",
+      "What problems can AI help you solve?",
+      "Do you think people rely too much on AI? Why?"
+    ],
+    "patterns": [
+      "I often use ... to ...",
+      "What I like most about ... is ...",
+      "One of the biggest advantages is that ...",
+      "Instead of ..., I can ...",
+      "From my perspective, ..."
+    ]
+  },
+  "reading": {
+    "title": "Digital habits across generations — British Council (B1 alternative)",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1/digital-habits-across-generations",
+    "range": "Read the article for 10 minutes. Focus on the main idea and differences in digital habits.",
+    "questions": [
+      "What is the main idea?",
+      "How do digital habits differ between generations?",
+      "What examples does the article provide?",
+      "Which digital habits would you like to change?"
+    ]
+  },
+  "writing": "Write 50–80 words about your experience with AI. Describe a tool, its use, benefits and your opinion.",
+  "quiz": [
+    {
+      "q": "I use AI ___ improve my work efficiency.",
+      "options": [
+        "for",
+        "to",
+        "doing"
+      ],
+      "answer": 1,
+      "explanation": "to + verb expresses purpose."
+    },
+    {
+      "q": "I'm going to the gym to do ___ training.",
+      "options": [
+        "stress",
+        "strong",
+        "strength"
+      ],
+      "answer": 2,
+      "explanation": "Strength training = 力量训练。"
+    },
+    {
+      "q": "I think ___ a useful feature.",
+      "options": [
+        "it's",
+        "is",
+        "it"
+      ],
+      "answer": 0,
+      "explanation": "A clause needs a subject and verb."
+    },
+    {
+      "q": "We need to ___ to new technology.",
+      "options": [
+        "adopt",
+        "adapt",
+        "automate"
+      ],
+      "answer": 1,
+      "explanation": "adapt to = 适应。"
+    },
+    {
+      "q": "This tool helps me ___ time.",
+      "options": [
+        "keep",
+        "make",
+        "save"
+      ],
+      "answer": 2,
+      "explanation": "save time = 节省时间。"
+    }
+  ],
+  "quote": "Progress, not perfection."
+}
