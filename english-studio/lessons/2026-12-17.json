@@ -1,0 +1,169 @@
+{
+  "day": 2,
+  "topic": "How to Disagree Politely and Suggest a Change",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "Microsoft studied how people work. Among the 20% of users who received the most alerts, a meeting invite, email or chat came in every two minutes on average during an eight-hour workday. Could one short update replace several messages?",
+    "zh": "微软研究中，收到通知最多的两成用户在八小时工作日内平均每两分钟就收到一次会议邀请、邮件或聊天消息。一条简短的更新能代替多条消息吗？",
+    "source": "Microsoft WorkLab · Breaking down the infinite workday · June 17, 2025",
+    "url": "https://www.microsoft.com/en-us/worklab/work-trend-index/breaking-down-infinite-workday",
+    "question": "When would you send one update instead of several messages?"
+  },
+  "words": [
+    [
+      "suggest",
+      "/səˈdʒest/",
+      "v. 建议",
+      "suggest doing something",
+      "I suggest trying a shorter form."
+    ],
+    [
+      "concern",
+      "/kənˈsɝːn/",
+      "n. 顾虑",
+      "raise a concern",
+      "Can I raise a concern about the new form?"
+    ],
+    [
+      "agree",
+      "/əˈɡriː/",
+      "v. 同意",
+      "agree with someone",
+      "I agree with you about the deadline."
+    ],
+    [
+      "prefer",
+      "/prɪˈfɝː/",
+      "v. 更喜欢",
+      "prefer A to B",
+      "I prefer one update to five separate messages."
+    ],
+    [
+      "option",
+      "/ˈɑːpʃən/",
+      "n. 选择",
+      "another option",
+      "Another option is to keep both versions."
+    ],
+    [
+      "clear",
+      "/klɪr/",
+      "adj. 清楚的",
+      "make it clear",
+      "Let’s make it clear who checks the schedule."
+    ],
+    [
+      "confirm",
+      "/kənˈfɝːm/",
+      "v. 确认",
+      "confirm the details",
+      "Could you confirm the details before we send it?"
+    ],
+    [
+      "feedback",
+      "/ˈfiːdbæk/",
+      "n. 反馈",
+      "ask for feedback",
+      "Let’s ask for feedback after a week."
+    ]
+  ],
+  "phrases": [
+    "see your point — 理解你的观点 · I see your point about speed.",
+    "cut down on — 减少 · This could cut down on typing.",
+    "try it out — 试用 · Let’s try it out for a week.",
+    "I’m on board. — 我支持这个提议。",
+    "That works for me. — 这个安排我可以。"
+  ],
+  "listening": {
+    "title": "British Council · Agreeing and disagreeing | B1 · Listen to Emir and Paul, check the transcript, then shadow two lines (5 + 5 + 5 min).",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b1/agreeing-disagreeing",
+    "questions": [
+      "What are Paul and Emir discussing?",
+      "What two words does Paul use to describe what the client wants?",
+      "Why does Paul think Emir’s designs might not fit the brief?",
+      "What two changes do they mention near the end?"
+    ]
+  },
+  "speaking": {
+    "task": "A teammate says, “The old way works. Why change it?” In 60–90 seconds, acknowledge a concern, suggest a simpler closing report, give an example and propose a one-week trial. Use suggest, concern and feedback.",
+    "questions": [
+      "How do you prepare a closing report now?",
+      "Which step takes the most time?",
+      "Why might someone prefer the old way?",
+      "What change would you suggest and why?",
+      "How would you know if it worked?"
+    ],
+    "patterns": [
+      "I see your point about ...",
+      "My main concern is that ...",
+      "I suggest trying ...",
+      "We could use ... to ...",
+      "Could you tell me what you think about ...?"
+    ]
+  },
+  "reading": {
+    "title": "Innovation in business · British Council",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1/innovation-business",
+    "range": "B1 · Read the introduction and sections 1 and 3 (5 min). Focus on review, reduce costs and target a market. Summarize how to judge a change and answer the questions (5 min).",
+    "questions": [
+      "What are two benefits of reviewing how a business works?",
+      "What should a company consider before using new technology?",
+      "Which new audiences did Nintendo reach with the Wii?",
+      "What would you measure before recommending a new reporting tool?"
+    ]
+  },
+  "writing": "Write a 50–80 word team message. Acknowledge a concern, suggest a one-week trial of a shorter closing report, explain its purpose using to + verb, and ask for feedback. Start with “Hi team, I see your point about ...”",
+  "quiz": [
+    {
+      "q": "I suggest ___ the form.",
+      "options": [
+        "try",
+        "trying",
+        "to try"
+      ],
+      "answer": 1,
+      "explanation": "suggest 后接动名词。"
+    },
+    {
+      "q": "I ___ with you.",
+      "options": [
+        "agree",
+        "am agree",
+        "agreement"
+      ],
+      "answer": 0,
+      "explanation": "agree 是动词。"
+    },
+    {
+      "q": "Could you tell me what ___?",
+      "options": [
+        "should we change",
+        "do we change",
+        "we should change"
+      ],
+      "answer": 2,
+      "explanation": "间接问句用陈述语序。"
+    },
+    {
+      "q": "We use this feature ___ time.",
+      "options": [
+        "for save",
+        "to save",
+        "saving"
+      ],
+      "answer": 1,
+      "explanation": "to + 动词原形表示目的。"
+    },
+    {
+      "q": "Could you give me ___?",
+      "options": [
+        "some feedback",
+        "a feedback",
+        "feedbacks"
+      ],
+      "answer": 0,
+      "explanation": "feedback 表示反馈时通常不可数。"
+    }
+  ],
+  "quote": "I see your point. What if we tried it for a week?"
+}
