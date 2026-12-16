@@ -1,0 +1,9 @@
+{
+  "name": "english-studio",
+  "vars": { "PUBLIC_LESSONS": "1" },
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-08",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "english-studio-db", "database_id": "4ddadd37-9b89-4b24-ba92-319099bbecb9" }
+  ]
+}
