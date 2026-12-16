@@ -1,8 +1,8 @@
 # English Studio
 
-使用独立的 Cloudflare Pages 项目，连接 LucianLei/lucian-studio 的 main 分支。根目录为 `english-studio`，构建命令为 `node build.mjs`，输出目录为 `dist`。Pages 从根目录的 functions 自动编译接口。仅部署 dist 中的静态资源，数据库脚本和测试文件不对外发布。
+正式站点 https://english-studio-5si.pages.dev/ 使用 Cloudflare Pages 直接部署。代码有变化时，在 english-studio 目录运行 `node build.mjs && node --test records.test.mjs && wrangler pages deploy dist --project-name english-studio --branch main`。生产配置见 wrangler.json。D1 已初始化，ENGLISH_STUDIO_KEY 由 Pages Secret 管理，禁止写入代码。
 
-在已有 D1 数据库 english-studio-db 执行 database/schema.sql，绑定生产环境变量 DB。配置随机长密钥 ENGLISH_STUDIO_KEY 为加密 Secret，重新部署。wrangler.local.json 仅供本地模拟。不要将真实密钥写入仓库。课程可公开阅读，学习记录接口为单人使用，持有密钥即可读写全部记录。如需整站私有，请为自定义域和 Pages 默认域配置 Cloudflare Access。
+已打包课程优先。新增课程由 /api/lessons 从公开仓库 LucianLei/lucian-studio 的 main 分支 english-studio/lessons 读取，提交记录也使用同一课程来源。首次读取的新课程会缓存在 D1 的 daily_lessons 表中。GitHub 不可用时仍可使用已打包和已缓存的课程。更新已打包课程需重新部署。只有课程和网页公开，学习记录需要密钥。页面底部设置密钥，仅当前浏览器会话有效。
 
 每日新增 lessons/YYYY-MM-DD.json，沿用 2026-12-16.json 的字段。按上海时间打开当天课程。浏览器自动保存本机记录，提交时同步到云端。同一天最后一次提交生效，换设备时请先恢复。旧快照在下次提交时写入分表。
 

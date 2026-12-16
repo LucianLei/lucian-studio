@@ -106,3 +106,28 @@ test("Save, restore and resubmit without duplicates or stale answers", async () 
     32,
   );
 });
+
+test("New lessons remain available during a directory rate limit", async (t) => {
+  const { course, dates } = await import("./courses.js");
+  const db = new DatabaseSync(":memory:");
+  db.exec(readFileSync("database/schema.sql","utf8"));
+  const env = {
+    PUBLIC_LESSONS: "1",
+    ASSETS: {fetch: async url => url.pathname === "/dates.json" ? Response.json([]) : new Response(null,{status:404})},
+    DB: {prepare(sql) {
+      const query = db.prepare(sql);
+      return {
+        all: async () => ({results:query.all()}),
+        bind: (...args) => ({first: async () => query.get(...args), run: async () => query.run(...args)})
+      };
+    }}
+  };
+  const origin = "https://example.com";
+  const lesson = JSON.parse(readFileSync("lessons/2026-12-16.json"));
+  const remote = t.mock.method(globalThis, "fetch", async () => Response.json(lesson));
+  assert.deepEqual(await course(env, origin, date), lesson);
+  remote.mock.mockImplementation(async () => new Response(null,{status:403}));
+  assert.deepEqual(await dates(env, origin), [date]);
+  assert.deepEqual(await course(env, origin, date), lesson);
+  db.close();
+});

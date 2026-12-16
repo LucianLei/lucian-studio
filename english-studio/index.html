@@ -137,6 +137,28 @@
       background: transparent;
       color: inherit;
     }
+    .library {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .library label { margin: 0; font-weight: 600; }
+    #archive { max-width: 100%; }
+    #notice { margin: 10px 0 0; }
+    nav { flex-wrap: wrap; gap: 6px 16px; }
+    main { overflow-wrap: anywhere; }
+    @media (max-width: 580px) {
+      header { padding: 10px 14px; gap: 8px; }
+      header span { display: none; }
+      main { padding: 4px 12px 44px; }
+      article, .hero { padding: 18px; border-radius: 18px; }
+      h1 { font-size: 32px; letter-spacing: -1px; }
+      .grid { grid-template-columns: 1fr; }
+      button { margin-bottom: 6px; }
+      input[type="date"] { min-width: 0; max-width: 54%; }
+    }
     @media (prefers-color-scheme: dark) {
       body {
         background: #111823;
@@ -164,17 +186,21 @@
     }
   </style>
   <header>
-    <b>English Studio / Daily Coach</b
+    <b>English Studio<span> / Daily Coach</span></b
     ><input id="date" type="date" aria-label="学习日期" />
   </header>
   <main>
     <div class="hero">
+      <div class="library">
+        <label for="archive">全部课程</label>
+        <select id="archive" aria-label="全部课程" hidden></select>
+      </div>
+      <p id="notice" role="status" class="muted" hidden></p>
       <small id="day"></small>
       <h1 id="title">Your daily English.</h1>
       <p id="subtitle"></p>
       <progress id="progress" max="7" value="0"></progress>
       <p id="status"></p>
-      <select id="archive" aria-label="历史课程" hidden></select>
       <nav id="nav"></nav>
     </div>
     <div id="content"></div>
@@ -257,12 +283,13 @@
       );
     }
     let generation = 0;
-    async function load(d) {
+    async function load(d, initial = false) {
       if (!d) {
         $("date").value = date;
         return;
       }
       const requestId = ++generation;
+      $("notice").hidden = true;
       date = d;
       lesson = null;
       $("content").replaceChildren();
@@ -282,10 +309,25 @@
       let next = null;
       try {
         let r = await fetch("lessons/" + d + ".json", { cache: "no-store" });
+        if (!r.ok || !r.headers.get("content-type")?.includes("application/json"))
+          r = await fetch("api/lessons?date=" + d, { cache: "no-store" });
         if (!r.ok) throw Error();
         next = await r.json();
       } catch {}
       if (requestId !== generation) return;
+      if (!next && initial) {
+        const days = await catalog;
+        if (requestId !== generation) return;
+        const latest = days.find(day => day < today);
+        if (latest) {
+          await load(latest);
+          if (generation === requestId + 1 && lesson) {
+            $("notice").textContent = "今日课程暂未加载，已打开最近一期。";
+            $("notice").hidden = false;
+          }
+          return;
+        }
+      }
       lesson = next;
       $("submit").disabled = !lesson;
       $("day").textContent = d;
@@ -564,13 +606,13 @@
         $("saved").textContent = "无法访问剪贴板，请使用导出。";
       }
     };
-    load(today);
     $("archive").onchange = (e) => load(e.target.value);
-    fetch("dates.json", { cache: "no-store" })
-      .then((r) => r.json())
+    const catalog = fetch("api/lessons", { cache: "no-store" })
+      .then(r => r.json())
+      .catch(async () => (await fetch("dates.json", { cache: "no-store" })).json())
       .then((dates) => {
         const archive = $("archive");
-        archive.append(new Option("选择课程", ""));
+        const days = [...new Set(dates)].sort().reverse();
         for (const day of [...new Set([today, ...dates])].sort().reverse()) {
           archive.append(
             new Option(day === today ? "今天 · " + day : day, day),
@@ -578,7 +620,9 @@
         }
         archive.value = date;
         archive.hidden = false;
+        return days;
       })
-      .catch(() => {});
+      .catch(() => []);
+    load(today, true);
   </script>
 </html>

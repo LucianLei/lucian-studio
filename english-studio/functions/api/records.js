@@ -1,3 +1,4 @@
+import { course } from "../../courses.js";
 const mapOf = (obj, check) =>
   obj &&
   typeof obj === "object" &&
@@ -57,15 +58,8 @@ export async function onRequest({ request, env }) {
       return out({ error: "Invalid JSON" }, 400);
     }
     if (!valid(s)) return out({ error: "Invalid record" }, 400);
-    const response = await env.ASSETS.fetch(
-      new URL("/lessons/" + date + ".json", request.url),
-    );
-    if (
-      !response.ok ||
-      !response.headers.get("content-type")?.includes("application/json")
-    )
-      return out({ error: "Lesson unavailable" }, 404);
-    const lesson = await response.json();
+    const lesson = await course(env, request.url, date);
+    if (!lesson) return out({ error: "Lesson unavailable" }, 404);
     const answers = { ...s.answers };
     for (const [id, index] of Object.entries(s.quiz)) {
       if (typeof lesson.quiz[id]?.options?.[index] !== "string")
