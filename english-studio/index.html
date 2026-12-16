@@ -1,8 +1,584 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>English Studio</title><style>
-*{box-sizing:border-box}body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;background:#f2f5fa;color:#18243a}header{position:sticky;top:0;z-index:3;background:#f8faffdd;backdrop-filter:blur(24px);border-bottom:1px solid #dbe4ef;padding:16px 5%;display:flex;justify-content:space-between;align-items:center}main{max-width:1100px;margin:auto;padding:28px 20px 80px}h1{font-size:clamp(36px,6vw,64px);line-height:1.05;letter-spacing:-2px;margin:12px 0}h2{font-size:23px;margin:0 0 12px}small,.muted{color:#63738b}article,.hero{background:white;border-radius:24px;padding:24px;margin:16px 0;box-shadow:0 8px 36px #23456a0b}.hero{background:linear-gradient(125deg,#e2edff,#fff 75%)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.word{border:1px solid #dce5f1;border-radius:16px;padding:14px}button,input,textarea,select{font:inherit}button{border:0;border-radius:12px;padding:10px 16px;background:#1671ee;color:white;cursor:pointer}button.secondary{background:#e7effe;color:#1556b1}textarea{width:100%;min-height:80px;border:1px solid #ccd7e6;border-radius:12px;padding:12px;background:transparent;color:inherit}label{display:block;margin:9px 0}input[type=checkbox]{accent-color:#1671ee;width:19px;height:19px;vertical-align:middle}a{color:#1671ee}progress{width:100%;height:12px;accent-color:#1671ee}nav{display:flex;gap:12px;overflow:auto;padding:8px 0}nav a{white-space:nowrap;text-decoration:none}article{scroll-margin-top:90px}select,input[type=date],input[type=number]{padding:8px;border:1px solid #ccd7e6;border-radius:10px;background:transparent;color:inherit}@media(prefers-color-scheme:dark){body{background:#111823;color:#e9eff8}header{background:#182231dd;border-color:#344155}article,.word{background:#1c2737;border-color:#344155}.hero{background:linear-gradient(125deg,#193b69,#1c2737)}small,.muted{color:#aabbd3}a{color:#80b5ff}} </style><header><b>English Studio / Daily Coach</b><input id="date" type="date" aria-label="学习日期"></header><main><div class="hero"><small id="day"></small><h1 id="title">Your daily English.</h1><p id="subtitle"></p><progress id="progress" max="7" value="0"></progress><p id="status"></p><nav id="nav"></nav></div><div id="content"></div><article><h2>Learning record</h2><p>实际学习分钟数 <input id="minutes" type="number" min="0" max="1440" value="0"></p><button id="submit">提交学习记录</button> <button class="secondary" id="export">导出 JSON</button> <button class="secondary" id="copy">复制给英语教练</button><button class="secondary" id="cloudKey">设置云端访问密钥</button> <button class="secondary" id="restore">从云端恢复</button><p id="saved" role="status"></p><p class="muted">本地自动保存；配置云端密钥后可主动提交或恢复。私人答案不会上传至公开 GitHub。</p></article></main><script>
-const $=id=>document.getElementById(id),today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Shanghai',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());let lesson,state,date;const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const safe=u=>{try{let x=new URL(u);return x.protocol==='https:'?x.href:''}catch{return ''}};const key=()=> 'english-studio:'+date;function save(){localStorage.setItem(key(),JSON.stringify(state));update()}function update(){let n=Object.values(state.done).filter(Boolean).length;$('progress').value=n;$('status').textContent=n+'/7 模块完成 · 自动保存于本机';}
-function field(id,q){return '<label>'+esc(q)+'<textarea data-field="'+id+'" placeholder="Answer in English…">'+esc(state.answers[id]||'')+'</textarea></label>'}
-async function load(d){date=d;$('date').value=d;state=JSON.parse(localStorage.getItem(key())||'{"done":{},"answers":{},"words":{},"quiz":{},"minutes":0}');$('minutes').value=state.minutes||0;$('saved').textContent='';try{let r=await fetch('lessons/'+d+'.json',{cache:'no-store'});if(!r.ok)throw Error();lesson=await r.json()}catch{lesson=null}$('day').textContent=d;$('title').textContent=lesson?.topic||'No lesson published yet';$('subtitle').textContent=lesson?'Day '+lesson.day+' · '+lesson.level+' · 60 minutes':'当天课程尚未发布，请选择已有日期。';$('nav').innerHTML='';$('content').innerHTML='';if(!lesson){update();return}let l=lesson;let sections=[['Daily Brief',5,'<p>'+esc(l.brief.text)+'</p><p>'+esc(l.brief.zh)+'</p><p>'+esc(l.brief.source)+' '+(safe(l.brief.url)?'<a href="'+esc(safe(l.brief.url))+'" target="_blank" rel="noopener">Source</a>':'')+'</p>'+field('brief',l.brief.question)],['Vocabulary',10,'<div class="grid">'+l.words.map((w,i)=>'<div class="word"><b>'+esc(w[0])+'</b> <small>'+esc(w[1])+'</small><p>'+esc(w[2])+' · '+esc(w[3])+'</p><p>'+esc(w[4])+'</p><label><input type="checkbox" data-word="'+i+'" '+(state.words[i]?'checked':'')+'> 已复习</label></div>').join('')+'</div><p>'+l.phrases.map(esc).join('<br>')+'</p>'],['Listening',15,'<p>'+esc(l.listening.title)+'</p><a href="'+esc(safe(l.listening.url))+'" target="_blank" rel="noopener">打开听力材料</a><p>4 min 不看字幕 · 6 min 字幕精听 · 5 min 跟读</p>'+l.listening.questions.map((q,i)=>field('listen'+i,q)).join('')],['Speaking',15,'<p>'+esc(l.speaking.task)+'</p>'+l.speaking.questions.map((q,i)=>field('speak'+i,q)).join('')+'<p>'+l.speaking.patterns.map(esc).join('<br>')+'</p>'+field('speech','60–120 秒演讲提纲 / 转录')],['Reading',10,'<p>'+esc(l.reading.title)+'</p><a href="'+esc(safe(l.reading.url))+'" target="_blank" rel="noopener">阅读原文</a><p>'+esc(l.reading.range)+'</p>'+l.reading.questions.map((q,i)=>field('read'+i,q)).join('')],['Writing',5,field('essay',l.writing)+'<small id="wc"></small>'],['Review',0,l.quiz.map((q,i)=>'<p>'+esc(q.q)+'</p>'+q.options.map((o,j)=>'<label><input type="radio" name="quiz'+i+'" data-quiz="'+i+'" value="'+j+'" '+(state.quiz[i]===j?'checked':'')+'> '+esc(o)+'</label>').join('')+'<small id="feedback'+i+'"></small>').join('')+'<p>'+esc(l.quote)+'</p>']];$('nav').innerHTML=sections.map((s,i)=>'<a href="#s'+i+'">'+s[0]+'</a>').join('');$('content').innerHTML=sections.map((s,i)=>'<article id="s'+i+'"><small>0'+(i+1)+' / '+s[1]+' min</small><h2>'+s[0]+'</h2>'+s[2]+'<label><input type="checkbox" data-done="'+i+'" '+(state.done[i]?'checked':'')+'> 标记完成</label></article>').join('');feedback();update()}
-function feedback(){if(!lesson)return;lesson.quiz.forEach((q,i)=>{$('feedback'+i).textContent=state.quiz[i]===undefined?'':(state.quiz[i]===q.answer?'Correct! ':'Try again. ')+q.explanation});$('wc').textContent=(state.answers.essay||'').trim().split(/\s+/).filter(Boolean).length+' words'}
-document.addEventListener('input',e=>{let t=e.target;if(t.dataset.field!==undefined)state.answers[t.dataset.field]=t.value;else if(t.dataset.done!==undefined)state.done[t.dataset.done]=t.checked;else if(t.dataset.word!==undefined)state.words[t.dataset.word]=t.checked;else if(t.dataset.quiz!==undefined)state.quiz[t.dataset.quiz]=+t.value;else if(t.id==='minutes')state.minutes=+t.value;else return;save();feedback()});$('date').onchange=e=>load(e.target.value);let cloudKey=sessionStorage.getItem('english-studio-key')||''; $('cloudKey').onclick=()=>{let k=prompt('请输入 Cloudflare 中配置的 ENGLISH_STUDIO_KEY（仅本次浏览器会话保存）');if(k!==null){cloudKey=k.trim();sessionStorage.setItem('english-studio-key',cloudKey);$('saved').textContent=cloudKey?'已设置访问密钥，尚未验证。':'已清除访问密钥。'}}; async function cloud(method,d,record){const r=await fetch('api/records?date='+encodeURIComponent(d),{method,headers:{Authorization:'Bearer '+cloudKey,'Content-Type':'application/json'},...(record?{body:JSON.stringify(record)}:{})});if(!r.ok||!r.headers.get('Content-Type')?.includes('application/json'))throw Error('Cloud unavailable: '+r.status);return r.json()} $('submit').onclick=async()=>{state.submittedAt=new Date().toISOString();save();if(!cloudKey){$('saved').textContent='已提交至本机；未配置云端访问密钥。';return}let d=date;try{await cloud('PUT',d,state);if(date===d)$('saved').textContent='云端提交成功。'}catch(e){if(date===d)$('saved').textContent='云端提交失败，本机记录已保留。'+e.message}}; $('restore').onclick=async()=>{if(!cloudKey){$('saved').textContent='请先设置访问密钥。';return}let d=date;try{let r=await cloud('GET',d);if(date!==d)return;if(!r.state){$('saved').textContent='此日期暂无云端记录。';return}if(!confirm('用云端记录覆盖当前日期的本机记录？'))return;localStorage.setItem(key(),JSON.stringify(r.state));await load(d);$('saved').textContent='已恢复云端记录。'}catch(e){$('saved').textContent='恢复失败：'+e.message}};function report(){return JSON.stringify({date,topic:lesson?.topic,...state},null,2)}$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([report()],{type:'application/json'}));a.download=date+'.json';a.click();URL.revokeObjectURL(a.href)};$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('请批改我的英语学习记录：\n'+report());$('saved').textContent='已复制，可粘贴给教练。'}catch{$('saved').textContent='无法访问剪贴板，请使用导出。'}};load(today);
-</script></html>
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>English Studio</title
+  ><style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font:
+        16px/1.65 -apple-system,
+        BlinkMacSystemFont,
+        "PingFang SC",
+        sans-serif;
+      background: #f2f5fa;
+      color: #18243a;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 3;
+      background: #f8faffdd;
+      backdrop-filter: blur(24px);
+      border-bottom: 1px solid #dbe4ef;
+      padding: 16px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    main {
+      max-width: 1100px;
+      margin: auto;
+      padding: 28px 20px 80px;
+    }
+    h1 {
+      font-size: clamp(36px, 6vw, 64px);
+      line-height: 1.05;
+      letter-spacing: -2px;
+      margin: 12px 0;
+    }
+    h2 {
+      font-size: 23px;
+      margin: 0 0 12px;
+    }
+    small,
+    .muted {
+      color: #63738b;
+    }
+    article,
+    .hero {
+      background: white;
+      border-radius: 24px;
+      padding: 24px;
+      margin: 16px 0;
+      box-shadow: 0 8px 36px #23456a0b;
+    }
+    .hero {
+      background: linear-gradient(125deg, #e2edff, #fff 75%);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+    .word {
+      border: 1px solid #dce5f1;
+      border-radius: 16px;
+      padding: 14px;
+    }
+    button,
+    input,
+    textarea,
+    select {
+      font: inherit;
+    }
+    button {
+      border: 0;
+      border-radius: 12px;
+      padding: 10px 16px;
+      background: #1671ee;
+      color: white;
+      cursor: pointer;
+    }
+    button.secondary {
+      background: #e7effe;
+      color: #1556b1;
+    }
+    textarea {
+      width: 100%;
+      min-height: 80px;
+      border: 1px solid #ccd7e6;
+      border-radius: 12px;
+      padding: 12px;
+      background: transparent;
+      color: inherit;
+    }
+    label {
+      display: block;
+      margin: 9px 0;
+    }
+    input[type="checkbox"] {
+      accent-color: #1671ee;
+      width: 19px;
+      height: 19px;
+      vertical-align: middle;
+    }
+    a {
+      color: #1671ee;
+    }
+    progress {
+      width: 100%;
+      height: 12px;
+      accent-color: #1671ee;
+    }
+    nav {
+      display: flex;
+      gap: 12px;
+      overflow: auto;
+      padding: 8px 0;
+    }
+    nav a {
+      white-space: nowrap;
+      text-decoration: none;
+    }
+    article {
+      scroll-margin-top: 90px;
+    }
+    select,
+    input[type="date"],
+    input[type="number"] {
+      padding: 8px;
+      border: 1px solid #ccd7e6;
+      border-radius: 10px;
+      background: transparent;
+      color: inherit;
+    }
+    @media (prefers-color-scheme: dark) {
+      body {
+        background: #111823;
+        color: #e9eff8;
+      }
+      header {
+        background: #182231dd;
+        border-color: #344155;
+      }
+      article,
+      .word {
+        background: #1c2737;
+        border-color: #344155;
+      }
+      .hero {
+        background: linear-gradient(125deg, #193b69, #1c2737);
+      }
+      small,
+      .muted {
+        color: #aabbd3;
+      }
+      a {
+        color: #80b5ff;
+      }
+    }
+  </style>
+  <header>
+    <b>English Studio / Daily Coach</b
+    ><input id="date" type="date" aria-label="学习日期" />
+  </header>
+  <main>
+    <div class="hero">
+      <small id="day"></small>
+      <h1 id="title">Your daily English.</h1>
+      <p id="subtitle"></p>
+      <progress id="progress" max="7" value="0"></progress>
+      <p id="status"></p>
+      <select id="archive" aria-label="历史课程" hidden></select>
+      <nav id="nav"></nav>
+    </div>
+    <div id="content"></div>
+    <article>
+      <h2>Learning record</h2>
+      <p>
+        实际学习分钟数
+        <input
+          id="minutes"
+          required
+          type="number"
+          min="0"
+          max="1440"
+          value="0"
+        />
+      </p>
+      <button id="submit">提交学习记录</button>
+      <button class="secondary" id="export">导出 JSON</button>
+      <button class="secondary" id="copy">复制给英语教练</button
+      ><button class="secondary" id="cloudKey">设置云端访问密钥</button>
+      <button class="secondary" id="restore">从云端恢复</button>
+      <p id="saved" role="status"></p>
+      <p class="muted">
+        本地自动保存；配置云端密钥后可主动提交或恢复。私人答案不会上传至公开
+        GitHub。
+      </p>
+    </article>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id),
+      today = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Shanghai",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit",
+      }).format(new Date());
+    let lesson, state, date;
+    const esc = (x) =>
+      String(x ?? "").replace(
+        /[&<>"']/g,
+        (c) =>
+          ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;",
+          })[c],
+      );
+    const safe = (u) => {
+      try {
+        let x = new URL(u);
+        return x.protocol === "https:" ? x.href : "";
+      } catch {
+        return "";
+      }
+    };
+    const key = () => "english-studio:" + date;
+    function save() {
+      localStorage.setItem(key(), JSON.stringify(state));
+      update();
+    }
+    function update() {
+      let n = Object.values(state.done).filter(Boolean).length;
+      $("progress").value = n;
+      $("status").textContent =
+        n +
+        "/7 模块完成 · 自动保存于本机" +
+        (state.submittedAt ? " · 已打卡" : "");
+    }
+    function field(id, q) {
+      return (
+        "<label>" +
+        esc(q) +
+        '<textarea data-field="' +
+        id +
+        '" placeholder="Answer in English…">' +
+        esc(state.answers[id] || "") +
+        "</textarea></label>"
+      );
+    }
+    let generation = 0;
+    async function load(d) {
+      if (!d) {
+        $("date").value = date;
+        return;
+      }
+      const requestId = ++generation;
+      date = d;
+      lesson = null;
+      $("content").replaceChildren();
+      $("nav").replaceChildren();
+      $("title").textContent = "正在加载课程…";
+      $("subtitle").textContent = "";
+      $("day").textContent = d;
+      $("submit").disabled = true;
+      $("archive").value = d;
+      $("date").value = d;
+      state = JSON.parse(
+        localStorage.getItem(key()) ||
+          '{"done":{},"answers":{},"words":{},"quiz":{},"minutes":0}',
+      );
+      $("minutes").value = state.minutes || 0;
+      $("saved").textContent = "";
+      let next = null;
+      try {
+        let r = await fetch("lessons/" + d + ".json", { cache: "no-store" });
+        if (!r.ok) throw Error();
+        next = await r.json();
+      } catch {}
+      if (requestId !== generation) return;
+      lesson = next;
+      $("submit").disabled = !lesson;
+      $("day").textContent = d;
+      $("title").textContent = lesson?.topic || "No lesson published yet";
+      $("subtitle").textContent = lesson
+        ? "Day " + lesson.day + " · " + lesson.level + " · 60 minutes"
+        : "当天课程尚未发布，请选择已有日期。";
+      $("nav").innerHTML = "";
+      $("content").innerHTML = "";
+      if (!lesson) {
+        update();
+        return;
+      }
+      let l = lesson;
+      let sections = [
+        [
+          "Daily Brief",
+          5,
+          "<p>" +
+            esc(l.brief.text) +
+            "</p><p>" +
+            esc(l.brief.zh) +
+            "</p><p>" +
+            esc(l.brief.source) +
+            " " +
+            (safe(l.brief.url)
+              ? '<a href="' +
+                esc(safe(l.brief.url)) +
+                '" target="_blank" rel="noopener">Source</a>'
+              : "") +
+            "</p>" +
+            field("brief", l.brief.question),
+        ],
+        [
+          "Vocabulary",
+          10,
+          '<div class="grid">' +
+            l.words
+              .map(
+                (w, i) =>
+                  '<div class="word"><b>' +
+                  esc(w[0]) +
+                  "</b> <small>" +
+                  esc(w[1]) +
+                  "</small><p>" +
+                  esc(w[2]) +
+                  " · " +
+                  esc(w[3]) +
+                  "</p><p>" +
+                  esc(w[4]) +
+                  '</p><label><input type="checkbox" data-word="' +
+                  i +
+                  '" ' +
+                  (state.words[i] ? "checked" : "") +
+                  "> 已复习</label></div>",
+              )
+              .join("") +
+            "</div><p>" +
+            l.phrases.map(esc).join("<br>") +
+            "</p>",
+        ],
+        [
+          "Listening",
+          15,
+          "<p>" +
+            esc(l.listening.title) +
+            '</p><a href="' +
+            esc(safe(l.listening.url)) +
+            '" target="_blank" rel="noopener">打开听力材料</a><p>4 min 不看字幕 · 6 min 字幕精听 · 5 min 跟读</p>' +
+            l.listening.questions
+              .map((q, i) => field("listen" + i, q))
+              .join(""),
+        ],
+        [
+          "Speaking",
+          15,
+          "<p>" +
+            esc(l.speaking.task) +
+            "</p>" +
+            l.speaking.questions.map((q, i) => field("speak" + i, q)).join("") +
+            "<p>" +
+            l.speaking.patterns.map(esc).join("<br>") +
+            "</p>" +
+            field("speech", "60–120 秒演讲提纲 / 转录"),
+        ],
+        [
+          "Reading",
+          10,
+          "<p>" +
+            esc(l.reading.title) +
+            '</p><a href="' +
+            esc(safe(l.reading.url)) +
+            '" target="_blank" rel="noopener">阅读原文</a><p>' +
+            esc(l.reading.range) +
+            "</p>" +
+            l.reading.questions.map((q, i) => field("read" + i, q)).join(""),
+        ],
+        ["Writing", 5, field("essay", l.writing) + '<small id="wc"></small>'],
+        [
+          "Review",
+          0,
+          l.quiz
+            .map(
+              (q, i) =>
+                "<p>" +
+                esc(q.q) +
+                "</p>" +
+                q.options
+                  .map(
+                    (o, j) =>
+                      '<label><input type="radio" name="quiz' +
+                      i +
+                      '" data-quiz="' +
+                      i +
+                      '" value="' +
+                      j +
+                      '" ' +
+                      (state.quiz[i] === j ? "checked" : "") +
+                      "> " +
+                      esc(o) +
+                      "</label>",
+                  )
+                  .join("") +
+                '<small id="feedback' +
+                i +
+                '"></small>',
+            )
+            .join("") +
+            "<p>" +
+            esc(l.quote) +
+            "</p>",
+        ],
+      ];
+      $("nav").innerHTML = sections
+        .map((s, i) => '<a href="#s' + i + '">' + s[0] + "</a>")
+        .join("");
+      $("content").innerHTML = sections
+        .map(
+          (s, i) =>
+            '<article id="s' +
+            i +
+            '"><small>0' +
+            (i + 1) +
+            " / " +
+            s[1] +
+            " min</small><h2>" +
+            s[0] +
+            "</h2>" +
+            s[2] +
+            '<label><input type="checkbox" data-done="' +
+            i +
+            '" ' +
+            (state.done[i] ? "checked" : "") +
+            "> 标记完成</label></article>",
+        )
+        .join("");
+      feedback();
+      update();
+    }
+    function feedback() {
+      if (!lesson) return;
+      lesson.quiz.forEach((q, i) => {
+        $("feedback" + i).textContent =
+          state.quiz[i] === undefined
+            ? ""
+            : (state.quiz[i] === q.answer ? "Correct! " : "Try again. ") +
+              q.explanation;
+      });
+      $("wc").textContent =
+        (state.answers.essay || "").trim().split(/\s+/).filter(Boolean).length +
+        " words";
+    }
+    document.addEventListener("input", (e) => {
+      let t = e.target;
+      if (t.dataset.field !== undefined)
+        state.answers[t.dataset.field] = t.value;
+      else if (t.dataset.done !== undefined)
+        state.done[t.dataset.done] = t.checked;
+      else if (t.dataset.word !== undefined)
+        state.words[t.dataset.word] = t.checked;
+      else if (t.dataset.quiz !== undefined)
+        state.quiz[t.dataset.quiz] = +t.value;
+      else if (t.id === "minutes") state.minutes = +t.value;
+      else return;
+      save();
+      feedback();
+    });
+    $("date").onchange = (e) => load(e.target.value);
+    let cloudKey = sessionStorage.getItem("english-studio-key") || "";
+    $("cloudKey").onclick = () => {
+      let k = prompt(
+        "请输入 Cloudflare 中配置的 ENGLISH_STUDIO_KEY（仅本次浏览器会话保存）",
+      );
+      if (k !== null) {
+        cloudKey = k.trim();
+        sessionStorage.setItem("english-studio-key", cloudKey);
+        $("saved").textContent = cloudKey
+          ? "已设置访问密钥，尚未验证。"
+          : "已清除访问密钥。";
+      }
+    };
+    async function cloud(method, d, record) {
+      const r = await fetch("api/records?date=" + encodeURIComponent(d), {
+        method,
+        headers: {
+          Authorization: "Bearer " + cloudKey,
+          "Content-Type": "application/json",
+        },
+        ...(record ? { body: JSON.stringify(record) } : {}),
+      });
+      if (!r.ok || !r.headers.get("Content-Type")?.includes("application/json"))
+        throw Error("Cloud unavailable: " + r.status);
+      return r.json();
+    }
+    $("submit").onclick = async () => {
+      if (!$("minutes").reportValidity()) return;
+      state.submittedAt = new Date().toISOString();
+      save();
+      if (!cloudKey) {
+        $("saved").textContent = "已提交至本机；未配置云端访问密钥。";
+        return;
+      }
+      let d = date;
+      const id = generation;
+      $("submit").disabled = true;
+      try {
+        await cloud("PUT", d, state);
+        if (id === generation) $("saved").textContent = "云端提交成功。";
+      } catch (e) {
+        if (date === d)
+          $("saved").textContent = "云端提交失败，本机记录已保留。" + e.message;
+      } finally {
+        if (id === generation) $("submit").disabled = false;
+      }
+    };
+    $("restore").onclick = async () => {
+      if (!cloudKey) {
+        $("saved").textContent = "请先设置访问密钥。";
+        return;
+      }
+      let d = date;
+      try {
+        let r = await cloud("GET", d);
+        if (date !== d) return;
+        if (!r.state) {
+          $("saved").textContent = "此日期暂无云端记录。";
+          return;
+        }
+        if (!confirm("用云端记录覆盖当前日期的本机记录？")) return;
+        localStorage.setItem(key(), JSON.stringify(r.state));
+        await load(d);
+        $("saved").textContent = "已恢复云端记录。";
+      } catch (e) {
+        $("saved").textContent = "恢复失败：" + e.message;
+      }
+    };
+    function report() {
+      return JSON.stringify({ date, topic: lesson?.topic, ...state }, null, 2);
+    }
+    $("export").onclick = () => {
+      let a = document.createElement("a");
+      a.href = URL.createObjectURL(
+        new Blob([report()], { type: "application/json" }),
+      );
+      a.download = date + ".json";
+      a.click();
+      URL.revokeObjectURL(a.href);
+    };
+    $("copy").onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(
+          "请批改我的英语学习记录：\n" + report(),
+        );
+        $("saved").textContent = "已复制，可粘贴给教练。";
+      } catch {
+        $("saved").textContent = "无法访问剪贴板，请使用导出。";
+      }
+    };
+    load(today);
+    $("archive").onchange = (e) => load(e.target.value);
+    fetch("dates.json", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((dates) => {
+        const archive = $("archive");
+        archive.append(new Option("选择课程", ""));
+        for (const day of [...new Set([today, ...dates])].sort().reverse()) {
+          archive.append(
+            new Option(day === today ? "今天 · " + day : day, day),
+          );
+        }
+        archive.value = date;
+        archive.hidden = false;
+      })
+      .catch(() => {});
+  </script>
+</html>

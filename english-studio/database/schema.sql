@@ -8,3 +8,9 @@ CREATE TABLE IF NOT EXISTS assessments (assessment_id INTEGER PRIMARY KEY, asses
 CREATE TABLE IF NOT EXISTS progress_reports (period_type TEXT NOT NULL CHECK(period_type IN ('weekly','monthly')), period_start TEXT NOT NULL, period_end TEXT NOT NULL, content_json TEXT NOT NULL CHECK(json_valid(content_json)), PRIMARY KEY(period_type,period_start));
 CREATE INDEX IF NOT EXISTS vocabulary_review ON vocabulary_bank(next_review);
 CREATE INDEX IF NOT EXISTS mistakes_review ON mistake_book(next_review);
+
+CREATE TABLE IF NOT EXISTS studio_snapshots (
+  lesson_date TEXT PRIMARY KEY,
+  state_json TEXT NOT NULL CHECK(json_valid(state_json)),
+  updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
