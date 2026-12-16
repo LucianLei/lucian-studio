@@ -1,4 +1,5 @@
 import {
+  cpSync,
   readFileSync,
   readdirSync,
   mkdirSync,
@@ -74,6 +75,8 @@ for (const name of readdirSync("lessons").sort()) {
 assert(dates.length);
 mkdirSync("dist/lessons", { recursive: true });
 copyFileSync("index.html", "dist/index.html");
+cpSync("icons", "dist/icons", { recursive: true });
+copyFileSync("site.webmanifest", "dist/site.webmanifest");
 for (const date of dates)
   copyFileSync("lessons/" + date + ".json", "dist/lessons/" + date + ".json");
 writeFileSync("dist/dates.json", JSON.stringify(dates));

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+ <linearGradient id="sky" x1=".2" y1="0" x2=".8" y2="1">
+  <stop stop-color="#29adff"/><stop offset=".52" stop-color="#1665ed"/><stop offset="1" stop-color="#2335c7"/>
+ </linearGradient>
+ <linearGradient id="paper" x2=".8" y2="1">
+  <stop stop-color="white"/><stop offset=".75" stop-color="#ecf8ff"/><stop offset="1" stop-color="#bfe6ff"/>
+ </linearGradient>
+ <linearGradient id="light" x2=".3" y2="1">
+  <stop stop-color="#fff7ad"/><stop offset="1" stop-color="#ffbd35"/>
+ </linearGradient>
+</defs>
+<rect width="512" height="512" rx="114" fill="url(#sky)"/>
+<path fill="#86dfff" d="M78 211Q78 198 91 201L105 205V336Q105 350 122 352Q203 362 256 408Q309 362 390 352Q407 350 407 336V205L421 201Q434 198 434 211V358Q434 370 421 371Q334 376 273 417Q256 429 239 417Q178 376 91 371Q78 370 78 358Z"/>
+<path fill="url(#paper)" d="M124 155Q124 142 138 145Q199 157 246 203V376Q201 341 134 333Q124 332 124 321Z"/>
+<path fill="white" d="M266 203Q289 180 316 168Q329 192 357 199Q377 204 388 219V321Q388 332 378 333Q311 341 266 376Z"/>
+<path transform="translate(5 -12)" fill="url(#light)" d="M371 65Q376 51 382 65C396 110 400 115 445 129Q459 134 445 140C400 154 396 159 382 204Q376 218 371 204C357 159 352 154 307 140Q293 134 307 129C352 115 357 110 371 65Z"/>
+</svg>
