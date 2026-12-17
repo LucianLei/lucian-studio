@@ -1,0 +1,169 @@
+{
+  "day": 3,
+  "topic": "How to Share Your Achievements Without Sounding Arrogant",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "In a NACE survey, employers described what they look for on student resumes. They value people who can solve problems, work well with others and communicate clearly in writing and in person. They also look for a strong work ethic.",
+    "zh": "受访雇主在学生简历中关注解决问题、团队合作、书面和口头沟通能力，以及认真负责的工作态度。",
+    "source": "NACE · The Entry-Level Edge: What Employers Want to See on Student Resumes · December 2, 2026",
+    "url": "https://www.naceweb.org/talent-acquisition/trends-and-predictions/the-entry-level-edge-what-employers-want-to-see-on-student-resumes",
+    "question": "Which skill could you show with a short story?"
+  },
+  "words": [
+    [
+      "achievement",
+      "/əˈtʃiːvmənt/",
+      "n. 成就",
+      "a team achievement",
+      "It was a team achievement."
+    ],
+    [
+      "challenge",
+      "/ˈtʃælɪndʒ/",
+      "n. 挑战",
+      "face a challenge",
+      "We faced a challenge with attendance."
+    ],
+    [
+      "role",
+      "/roʊl/",
+      "n. 职责、角色",
+      "my role was to",
+      "My role was to train new staff."
+    ],
+    [
+      "lead",
+      "/liːd/",
+      "v. 带领",
+      "lead a workshop",
+      "I led a workshop for new hires."
+    ],
+    [
+      "contribute",
+      "/kənˈtrɪbjuːt/",
+      "v. 贡献、促成",
+      "contribute to",
+      "Everyone contributed to the project."
+    ],
+    [
+      "track",
+      "/træk/",
+      "v. 跟踪记录",
+      "track progress",
+      "We tracked attendance every week."
+    ],
+    [
+      "result",
+      "/rɪˈzʌlt/",
+      "n. 结果",
+      "as a result",
+      "As a result, fewer people missed the session."
+    ],
+    [
+      "impact",
+      "/ˈɪmpækt/",
+      "n. 影响",
+      "have an impact on",
+      "What impact did the change have on customers?"
+    ]
+  ],
+  "phrases": [
+    "take the lead on — 牵头 · I took the lead on training.",
+    "give credit to — 肯定他人的贡献 · I’d like to give credit to our trainers.",
+    "go up by — 增加了 · Attendance went up by 10% (example).",
+    "I pitched in. — 我也搭了把手。",
+    "We pulled it off. — 我们把这件难事做成了。"
+  ],
+  "listening": {
+    "title": "VOA · Lesson 41: Teamwork Works Best With a Team | First scene through the chart discussion. Listen without text, check the transcript, then shadow two lines (5 min each). Notice “If you look at…” and “I want to see…”",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-41-teamwork/3635015.html",
+    "questions": [
+      "What is Anna wondering about on her way to work?",
+      "When does the team have a work review?",
+      "Why does Ms. Weaver first think the numbers are falling?",
+      "What does she want to happen next?"
+    ]
+  },
+  "speaking": {
+    "task": "Tell me about a time you helped a team achieve a goal. Speak for 60–90 seconds. Use challenge, role and result. Describe one personal action, credit a teammate and give a real outcome. Do not invent numbers.",
+    "questions": [
+      "What challenge did the team face?",
+      "What was your role?",
+      "What did you personally do?",
+      "How did a teammate contribute?",
+      "What changed, and how do you know?"
+    ],
+    "patterns": [
+      "Our team needed to ...",
+      "My role was to ...",
+      "I took the lead on ...",
+      "A teammate helped by ...",
+      "We tracked ... and found that ..."
+    ]
+  },
+  "reading": {
+    "title": "The STAR method · National Careers Service",
+    "url": "https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method",
+    "range": "B1 · Read the STAR definitions and Example 1 (leadership skills) for 5 minutes. Focus on newsletter, sign-ups and campaign. Answer and summarize in 5 minutes.",
+    "questions": [
+      "What was the goal of the newsletter project?",
+      "What two actions did the candidate take?",
+      "How much did sign-ups change, and over what period?",
+      "How would you show impact without a number?"
+    ]
+  },
+  "writing": "Write a 50–80 word interview answer about a team achievement. Explain the challenge and your role, name one action in the past tense, give credit to a teammate and report a real result. Include feedback or suggest doing. Check I and we.",
+  "quiz": [
+    {
+      "q": "Last week I ___ a workshop.",
+      "options": [
+        "lead",
+        "led",
+        "leading"
+      ],
+      "answer": 1,
+      "explanation": "lead 的过去式是 led /led/。"
+    },
+    {
+      "q": "My teammate usually ___ attendance.",
+      "options": [
+        "tracks",
+        "track",
+        "to track"
+      ],
+      "answer": 0,
+      "explanation": "一般现在时第三人称单数用 tracks。"
+    },
+    {
+      "q": "I suggested ___ feedback.",
+      "options": [
+        "collect",
+        "to collect",
+        "collecting"
+      ],
+      "answer": 2,
+      "explanation": "suggest 后接动名词。"
+    },
+    {
+      "q": "Attendance rose from 20 to 25. It went up ___ 5.",
+      "options": [
+        "to",
+        "by",
+        "at"
+      ],
+      "answer": 1,
+      "explanation": "by 表示增量，to 表示最终值。"
+    },
+    {
+      "q": "Could you tell me what ___?",
+      "options": [
+        "your role was",
+        "was your role",
+        "did your role"
+      ],
+      "answer": 0,
+      "explanation": "间接问句用陈述语序。"
+    }
+  ],
+  "quote": "It was a team effort, and here’s how I contributed."
+}
