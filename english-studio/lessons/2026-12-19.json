@@ -1,0 +1,169 @@
+{
+  "day": 4,
+  "topic": "The Story Behind a Photo",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "On April 23, 2026, World Press Photo announced its Photo of the Year. Carol Guzy’s Separated by ICE shows a family being separated in a U.S. courthouse. The jury chose the photo from 42 contest winners. The contest received more than 57,000 entries.",
+    "zh": "卡萝尔·古兹的获奖照片记录了一家人在美国法院被迫分离的一刻。比赛收到超过 57,000 件投稿，评委从 42 个获奖作品中选出年度照片。",
+    "source": "World Press Photo · April 23, 2026",
+    "url": "https://www.worldpressphoto.org/news/2026/world-press-photo-of-the-year-announced",
+    "question": "What can a caption tell us that a photo alone cannot?"
+  },
+  "words": [
+    [
+      "capture",
+      "/ˈkæptʃɚ/",
+      "v. 捕捉",
+      "capture a moment",
+      "I wanted to capture the moment before the train left."
+    ],
+    [
+      "notice",
+      "/ˈnoʊtɪs/",
+      "v. 注意到",
+      "notice a detail",
+      "I noticed a red umbrella."
+    ],
+    [
+      "reflection",
+      "/rɪˈflekʃən/",
+      "n. 倒影",
+      "a reflection in a window",
+      "I saw my reflection in the window."
+    ],
+    [
+      "background",
+      "/ˈbækɡraʊnd/",
+      "n. 背景",
+      "in the background",
+      "There’s a bus in the background."
+    ],
+    [
+      "mood",
+      "/muːd/",
+      "n. 氛围、心情",
+      "set the mood",
+      "The soft light sets the mood."
+    ],
+    [
+      "remind",
+      "/rɪˈmaɪnd/",
+      "v. 使想起",
+      "remind someone of",
+      "This picture reminds me of home."
+    ],
+    [
+      "memory",
+      "/ˈmeməri/",
+      "n. 回忆",
+      "a favorite memory",
+      "That walk is one of my favorite memories."
+    ],
+    [
+      "caption",
+      "/ˈkæpʃən/",
+      "n. 图片说明",
+      "write a caption",
+      "I wrote a short caption for the photo."
+    ]
+  ],
+  "phrases": [
+    "catch my eye — 吸引目光 · The red umbrella caught my eye.",
+    "in the distance — 在远处 · I could see a bridge in the distance.",
+    "bring back memories — 勾起回忆 · This photo brings back memories.",
+    "I snapped this on my way home. — 这是我回家路上随手拍的。",
+    "It takes me right back. — 一下就让我回到了那一刻。"
+  ],
+  "listening": {
+    "title": "VOA · Lesson 12: Meet My Family | Listen from the park introduction through Aunt Lavender. 5 min blind, 5 min with transcript, 5 min shadowing. Notice “reminds me of” and “Do you want to…?”",
+    "url": "https://learningenglish.voanews.com/amp/lets-learn-english-lesson-12-meet-my-family/3301733.html",
+    "questions": [
+      "What does the park remind Anna of?",
+      "How is Anna feeling when Marsha asks what’s wrong?",
+      "What do Anna’s parents do at work?",
+      "What two activities does Anna mention when she talks about Aunt Lavender?"
+    ]
+  },
+  "speaking": {
+    "task": "Show a friend a favorite photo without showing the screen at first. Speak for 60–90 seconds. Use the past for the story and the present for the image. Include a detail, the mood and a memory. Then show the photo and ask what stood out.",
+    "questions": [
+      "When and where did you take it?",
+      "What caught your eye?",
+      "What can we see in the background?",
+      "What happened just outside the frame?",
+      "Why did you keep this photo?"
+    ],
+    "patterns": [
+      "I took this photo while I was ...",
+      "The first thing I noticed was ...",
+      "In the background, you can see ...",
+      "The light gives it a ... mood.",
+      "It reminds me of ..."
+    ]
+  },
+  "reading": {
+    "title": "Social media influencers · British Council",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1/social-media-influencers",
+    "range": "B1 · Read tips 1–4 in 5 minutes. Notice niche, bio and consistently. Spend 5 minutes answering and summarizing how a caption helps readers connect with a photo.",
+    "questions": [
+      "Why should you choose a niche?",
+      "What should readers learn from your bio?",
+      "How can a story help you connect with followers?",
+      "What would you add to a caption that viewers cannot see?"
+    ]
+  },
+  "writing": "Write a 50–80 word caption for a photo. Describe one visible detail, tell what happened before or after the shot, and explain why you kept it. Use three new words, one past-tense verb and “It reminds me of …”.",
+  "quiz": [
+    {
+      "q": "Yesterday I ___ this photo.",
+      "options": [
+        "take",
+        "took",
+        "taken"
+      ],
+      "answer": 1,
+      "explanation": "yesterday 提示一般过去时。"
+    },
+    {
+      "q": "This photo ___ me of home.",
+      "options": [
+        "reminds",
+        "remind",
+        "to remind"
+      ],
+      "answer": 0,
+      "explanation": "单数主语搭配 reminds。"
+    },
+    {
+      "q": "I usually ___ pictures on weekends.",
+      "options": [
+        "to take",
+        "taking",
+        "take"
+      ],
+      "answer": 2,
+      "explanation": "usually 后直接用谓语动词。"
+    },
+    {
+      "q": "There’s a bridge ___ the background.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answer": 1,
+      "explanation": "固定搭配 in the background。"
+    },
+    {
+      "q": "I adjusted the brightness ___ the reflection easier to see.",
+      "options": [
+        "to make",
+        "for make",
+        "made"
+      ],
+      "answer": 0,
+      "explanation": "to + 动词原形表示目的。"
+    }
+  ],
+  "quote": "Every time I look at this photo, it takes me right back."
+}
