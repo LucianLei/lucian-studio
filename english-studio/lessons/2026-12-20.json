@@ -1,0 +1,169 @@
+{
+  "day": 5,
+  "topic": "Weekly Review: Help a Visitor Take a Better Photo",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "On December 3, Apple named (Not Boring) Camera its 2026 iPhone App of the Year. The app uses bright colors and creative effects to encourage people to try new ways of taking photos.",
+    "zh": "Apple 将年度 iPhone App 奖授予 (Not Boring) Camera。这款应用通过鲜明的色彩和创意特效鼓励用户尝试不同的拍摄方式。",
+    "source": "Apple Newsroom · December 3, 2026",
+    "url": "https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
+    "question": "Which feature would you show a beginner first, and why?"
+  },
+  "words": [
+    [
+      "feature",
+      "/ˈfiːtʃɚ/",
+      "n. 功能",
+      "a useful feature",
+      "The timer is a useful feature."
+    ],
+    [
+      "adjust",
+      "/əˈdʒʌst/",
+      "v. 调整",
+      "adjust the angle",
+      "Try adjusting the angle."
+    ],
+    [
+      "suggest",
+      "/səˈdʒest/",
+      "v. 建议",
+      "suggest doing something",
+      "I suggest stepping back."
+    ],
+    [
+      "feedback",
+      "/ˈfiːdbæk/",
+      "n. 反馈",
+      "ask for feedback",
+      "I asked for feedback on the photo."
+    ],
+    [
+      "challenge",
+      "/ˈtʃælɪndʒ/",
+      "n. 挑战",
+      "the biggest challenge",
+      "The biggest challenge was fitting everyone in."
+    ],
+    [
+      "result",
+      "/rɪˈzʌlt/",
+      "n. 结果",
+      "compare the results",
+      "Let’s compare the results."
+    ],
+    [
+      "background",
+      "/ˈbækɡraʊnd/",
+      "n. 背景",
+      "in the background",
+      "There’s a sign in the background."
+    ],
+    [
+      "remind",
+      "/rɪˈmaɪnd/",
+      "v. 使想起",
+      "remind someone of",
+      "This photo reminds me of home."
+    ]
+  ],
+  "phrases": [
+    "walk someone through — 分步指导 · Let me walk you through it.",
+    "catch my eye — 吸引目光 · The sign caught my eye.",
+    "take the lead on — 牵头 · I took the lead on the photo walk.",
+    "Give it a shot. — 试试看。",
+    "That works for me. — 这样安排我可以。"
+  ],
+  "listening": {
+    "title": "VOA · Lesson 16: Where Are You From? | Opening through Sabrina’s first comment about the city. Listen blind, check the transcript, shadow two lines (5 min each). Notice “Do you have time for…?” and “That’s right.”",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-16-where-are-you-from/3355849.html",
+    "questions": [
+      "Where is Anna working today?",
+      "What does she want to find out?",
+      "What country is Sabrina from?",
+      "What does Sabrina think of the city?"
+    ]
+  },
+  "speaking": {
+    "task": "A visitor says, “I’m always behind the camera. I’d love to be in this one.” Give a 60–90 second demo. Ask one question, suggest a feature, explain two steps and invite feedback. Then describe the result in the past tense.",
+    "questions": [
+      "What kind of photo would the visitor like?",
+      "What is the biggest challenge?",
+      "Which feature would you suggest and why?",
+      "What two steps would you demonstrate?",
+      "What changed in the second photo?"
+    ],
+    "patterns": [
+      "Would you like to ...?",
+      "I suggest trying ...",
+      "It helps you ...",
+      "First, ... Then, ...",
+      "How did that turn out?"
+    ]
+  },
+  "reading": {
+    "title": "Use iPhone camera tools to set up your shot · Apple Support",
+    "url": "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios",
+    "range": "B1 · Read “Use the timer” and “Use a grid and level to straighten your shot” (5 min). Notice shutter, frame and straighten. Close the page and explain the controls in plain English (5 min).",
+    "questions": [
+      "Which timer delays are listed?",
+      "What starts the countdown?",
+      "Where do you turn on Grid and Level?",
+      "How would you explain the grid without using technical terms?"
+    ]
+  },
+  "writing": "Write a 50–80 word follow-up to a visitor. Include the challenge, what you suggested, the result and a request for feedback. Use three review words, one past-tense verb and one sentence starting with “It helps …”.",
+  "quiz": [
+    {
+      "q": "The timer ___ me time to join the group.",
+      "options": [
+        "give",
+        "gives",
+        "giving"
+      ],
+      "answer": 1,
+      "explanation": "单数主语用 gives。"
+    },
+    {
+      "q": "I usually ___ two photos.",
+      "options": [
+        "take",
+        "to take",
+        "taking"
+      ],
+      "answer": 0,
+      "explanation": "usually 后直接用谓语动词。"
+    },
+    {
+      "q": "I suggested ___ the angle.",
+      "options": [
+        "adjust",
+        "to adjust",
+        "adjusting"
+      ],
+      "answer": 2,
+      "explanation": "suggest 后接动名词。"
+    },
+    {
+      "q": "We stepped back ___ everyone in the frame.",
+      "options": [
+        "for get",
+        "to get",
+        "got"
+      ],
+      "answer": 1,
+      "explanation": "to + 动词原形表示目的。"
+    },
+    {
+      "q": "Could you tell me where ___?",
+      "options": [
+        "the button is",
+        "is the button",
+        "does the button"
+      ],
+      "answer": 0,
+      "explanation": "间接问句用陈述语序。"
+    }
+  ],
+  "quote": "Let’s give it another shot."
+}
