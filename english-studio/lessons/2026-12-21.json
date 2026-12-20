@@ -1,0 +1,169 @@
+{
+  "day": 6,
+  "topic": "My Daily Routine: Early Shifts and Late Shifts",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "In 2025, on days they worked, 35% of employed people in the U.S. did at least some work at home. About 70% worked at their workplace for part or all of the day. Someone who worked in both places could count in both groups.",
+    "zh": "美国时间使用调查显示，工作日内有些人既在家办公也到工作场所上班，因此两组比例可以重叠。",
+    "source": "U.S. Bureau of Labor Statistics · American Time Use Survey · June 25, 2026",
+    "url": "https://www.bls.gov/news.release/atus.htm",
+    "question": "If you had no commute tomorrow, what would you do with the extra time?"
+  },
+  "words": [
+    [
+      "routine",
+      "/ruːˈtiːn/",
+      "n. 日常安排",
+      "morning routine",
+      "Making coffee is part of my morning routine."
+    ],
+    [
+      "shift",
+      "/ʃɪft/",
+      "n. 班次",
+      "work the late shift",
+      "I’m working the late shift today."
+    ],
+    [
+      "commute",
+      "/kəˈmjuːt/",
+      "n. 通勤",
+      "a short commute",
+      "My commute takes about half an hour."
+    ],
+    [
+      "usually",
+      "/ˈjuːʒuəli/",
+      "adv. 通常",
+      "usually get up",
+      "I usually get up at seven."
+    ],
+    [
+      "alarm",
+      "/əˈlɑrm/",
+      "n. 闹钟",
+      "set an alarm",
+      "I set an alarm for six."
+    ],
+    [
+      "pack",
+      "/pæk/",
+      "v. 收拾、装好",
+      "pack a lunch",
+      "I pack a lunch before I leave."
+    ],
+    [
+      "squeeze",
+      "/skwiːz/",
+      "v. 挤出",
+      "squeeze in a workout",
+      "I can squeeze in a workout before work."
+    ],
+    [
+      "unwind",
+      "/ʌnˈwaɪnd/",
+      "v. 放松",
+      "unwind after work",
+      "Music helps me unwind after work."
+    ]
+  ],
+  "phrases": [
+    "get ready for — 为……做准备 · I get ready for work at eight.",
+    "head out — 出门 · I head out after breakfast.",
+    "get off work — 下班 · What time do you get off work?",
+    "I’m running a little behind. — 我比计划慢了一点。",
+    "I’m calling it a night. — 今天就到这儿，我准备休息了。"
+  ],
+  "listening": {
+    "title": "VOA · Lesson 8: Are You Busy? | Opening through Jonathan’s conversation. 5 min blind, 5 min with the transcript, 5 min shadowing. Listen for “every day” and “right now.”",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-8-are-you-busy/3253185.html",
+    "questions": [
+      "Why does Anna want to talk to her coworkers?",
+      "What is Anne doing at 10 a.m.?",
+      "What does the studio light tell Anna about Jonathan?",
+      "How does Jonathan respond when Anna asks to see the studio?"
+    ]
+  },
+  "speaking": {
+    "task": "A coworker asks how you fit English practice into changing shifts. Speak for 60–90 seconds. Compare an early shift with a late shift, explain today’s plan and ask a follow-up question. Record twice, first without notes. Check usually + verb and it + verb-s.",
+    "questions": [
+      "What time do you usually get up on an early shift?",
+      "How long does your commute take?",
+      "What changes when you work a late shift?",
+      "How are you fitting English into your day today?",
+      "What helps you unwind after work?"
+    ],
+    "patterns": [
+      "On early shifts, I usually ...",
+      "It takes me ... to get to work.",
+      "When I start later, I can ...",
+      "Today I’m working ... so I’m going to ...",
+      "How about you?"
+    ]
+  },
+  "reading": {
+    "title": "Work–life balance · British Council",
+    "url": "https://learnenglish.britishcouncil.org/comment/204493",
+    "range": "B1 practice · Scroll to Reading text. Read Ronan and Jo (5 min). Notice commute, clock in and parental leave. Close the text and compare their routines in two sentences (5 min).",
+    "questions": [
+      "How long does Ronan spend commuting in a full workday, both ways?",
+      "How would Ronan prefer his employer to judge his work?",
+      "How did Jo’s workweek change, and why?",
+      "Which change would help your routine most, and why?"
+    ]
+  },
+  "writing": "Write a 50–80 word message to a coworker about your usual routine and today’s different shift. Include three new words, “I usually …”, “It takes me …” and “Today I’m going to …”. End with a question. Spend 4 minutes writing and 1 minute checking verbs.",
+  "quiz": [
+    {
+      "q": "I usually ___ breakfast before work.",
+      "options": [
+        "to eat",
+        "eat",
+        "eating"
+      ],
+      "answer": 1,
+      "explanation": "I usually 后直接用动词原形。"
+    },
+    {
+      "q": "My alarm ___ me up at six.",
+      "options": [
+        "wakes",
+        "wake",
+        "waking"
+      ],
+      "answer": 0,
+      "explanation": "单数主语搭配 wakes。"
+    },
+    {
+      "q": "I can ___ in a quick workout.",
+      "options": [
+        "to squeeze",
+        "squeezing",
+        "squeeze"
+      ],
+      "answer": 2,
+      "explanation": "can 后直接接动词原形。"
+    },
+    {
+      "q": "I left early ___ the train.",
+      "options": [
+        "for catch",
+        "to catch",
+        "catching"
+      ],
+      "answer": 1,
+      "explanation": "to catch 表示目的。"
+    },
+    {
+      "q": "Could you tell me when ___?",
+      "options": [
+        "your shift ends",
+        "does your shift end",
+        "ends your shift"
+      ],
+      "answer": 0,
+      "explanation": "间接问句使用陈述语序。"
+    }
+  ],
+  "quote": "I can squeeze in a little practice before my shift."
+}
