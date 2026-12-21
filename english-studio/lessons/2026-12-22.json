@@ -1,0 +1,169 @@
+{
+  "day": 7,
+  "topic": "A Quick Check-In: Share a Win and Ask for Feedback",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "On February 4, 2026, Apple announced a new training center in Bengaluru, India. Apple is working with Manipal Academy of Higher Education to help people who work for its suppliers build new skills. New courses were scheduled to start in March.",
+    "zh": "苹果宣布在印度班加罗尔与高校合作，为供应商员工提供技能培训。build new skills 培养新技能，be scheduled to 按计划将要。",
+    "source": "Apple Newsroom India · February 4, 2026",
+    "url": "https://www.apple.com/in/newsroom/2026/02/apple-launches-new-education-hub-for-supplier-employees-in-india/",
+    "question": "How would you know if a training session helped your team?"
+  },
+  "words": [
+    [
+      "quarter",
+      "/ˈkwɔrtɚ/",
+      "n. 季度",
+      "last quarter",
+      "I led two workshops last quarter."
+    ],
+    [
+      "goal",
+      "/ɡoʊl/",
+      "n. 目标",
+      "set a goal",
+      "We set a goal for the next workshop."
+    ],
+    [
+      "lead",
+      "/liːd/",
+      "v. 带领，主持",
+      "lead a session",
+      "I’ll lead the next session."
+    ],
+    [
+      "improve",
+      "/ɪmˈpruːv/",
+      "v. 改进",
+      "improve the demo",
+      "How can I improve the demo?"
+    ],
+    [
+      "result",
+      "/rɪˈzʌlt/",
+      "n. 结果",
+      "see results",
+      "We saw results within a week."
+    ],
+    [
+      "specific",
+      "/spəˈsɪfɪk/",
+      "adj. 具体的",
+      "a specific example",
+      "Could you give me a specific example?"
+    ],
+    [
+      "feedback",
+      "/ˈfiːdbæk/",
+      "n. 反馈",
+      "ask for feedback",
+      "I asked for feedback on my opening."
+    ],
+    [
+      "practice",
+      "/ˈpræktɪs/",
+      "v. 练习",
+      "practice doing something",
+      "I practice explaining each step."
+    ]
+  ],
+  "phrases": [
+    "walk someone through something — 逐步讲解 · I walked the team through the setup.",
+    "make a difference — 带来改变 · What made the biggest difference?",
+    "follow up on — 跟进 · I’ll follow up on your suggestion Friday.",
+    "Here’s a quick update. — 我简单同步一下进展。",
+    "What’s your take? — 你怎么看？"
+  ],
+  "listening": {
+    "title": "VOA · Lesson 49: Operation Spy! | From the opening through the first air duct scene. 5 min blind, 5 min with Conversation, 5 min shadowing. Listen for You mean …? and You’ve got it.",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-49-operation-spy/3763537.html",
+    "questions": [
+      "Where is Anna reporting from?",
+      "What does Ms. Weaver want Anna to learn, and why?",
+      "When does Anna need to be back?",
+      "Why does Anna hesitate at the air duct?"
+    ]
+  },
+  "speaking": {
+    "task": "Give your manager a 60–90 second update on a product demo. Describe the goal, one change, an observable result and a next step. Ask for specific feedback. Record twice, first without notes. Practice case: Last time you explained every step. This time you paused so customers could practice. Three customers finished the setup on their own.",
+    "questions": [
+      "What was your goal?",
+      "What did you change during the demo?",
+      "How could you tell it helped?",
+      "What will you try next time?",
+      "What feedback would you like?"
+    ],
+    "patterns": [
+      "My goal was to …",
+      "I usually …, but this time I …",
+      "As a result, …",
+      "Next time, I’ll …",
+      "Could you tell me what I could improve?"
+    ]
+  },
+  "reading": {
+    "title": "Giving and receiving positive feedback · British Council",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/reading/c1/giving-receiving-positive-feedback",
+    "range": "C1 source, guided excerpt only. Read the first paragraph under Reading text and the first sentence of paragraph two. 5 min reading + 5 min answering and summarizing. have a word, praise, obligatory, feedback sandwich.",
+    "questions": [
+      "What does the employee worry about over the weekend?",
+      "How does the manager start the meeting?",
+      "What are the three parts of a feedback sandwich?",
+      "How would you open the meeting to reduce uncertainty?"
+    ]
+  },
+  "writing": "Write a 50–80 word follow-up to your manager. Mention your goal, what you changed, one result and your next step. Ask for specific feedback using Could you tell me …? Use three target words. Write for 4 minutes and check verb forms for 1 minute.",
+  "quiz": [
+    {
+      "q": "Last quarter, I ___ a workshop.",
+      "options": [
+        "lead",
+        "led",
+        "leading"
+      ],
+      "answer": 1,
+      "explanation": "过去的事件用 led /led/。"
+    },
+    {
+      "q": "I usually ___ with a question.",
+      "options": [
+        "start",
+        "to start",
+        "starting"
+      ],
+      "answer": 0,
+      "explanation": "I usually 后直接用动词原形。"
+    },
+    {
+      "q": "Could you tell me what ___?",
+      "options": [
+        "can I improve",
+        "do I improve",
+        "I can improve"
+      ],
+      "answer": 2,
+      "explanation": "间接问句用主语加情态动词。"
+    },
+    {
+      "q": "Could I get ___ on my demo?",
+      "options": [
+        "a feedback",
+        "some feedback",
+        "feedbacks"
+      ],
+      "answer": 1,
+      "explanation": "feedback 在这里不可数。"
+    },
+    {
+      "q": "Next time, I’ll ___ more often.",
+      "options": [
+        "pause",
+        "to pause",
+        "paused"
+      ],
+      "answer": 0,
+      "explanation": "will 后接动词原形。"
+    }
+  ],
+  "quote": "What’s one thing I could do differently next time?"
+}
