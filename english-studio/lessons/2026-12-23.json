@@ -1,0 +1,169 @@
+{
+  "day": 8,
+  "topic": "Better Group Photos: Get Everyone in the Shot",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "Apple introduced iPhone 17 on September 9, 2025. With its Center Stage front camera, you can hold the phone upright and still take a landscape selfie. For group photos, AI can widen the view and switch to landscape to fit everyone in.",
+    "zh": "竖着拿手机也能拍横向自拍。多人合照时，前置相机可自动扩大取景范围。hold upright 竖着拿，switch to 切换到。",
+    "source": "Apple Newsroom · September 9, 2025",
+    "url": "https://www.apple.com/newsroom/2025/09/apple-debuts-iphone-17/",
+    "question": "How would you explain this feature to a family on vacation?"
+  },
+  "words": [
+    [
+      "shot",
+      "/ʃɑt/",
+      "n. 照片、镜头",
+      "a group shot",
+      "Let’s take a group shot."
+    ],
+    [
+      "frame",
+      "/freɪm/",
+      "n. 画面",
+      "in the frame",
+      "Everyone’s in the frame now."
+    ],
+    [
+      "upright",
+      "/ˈʌpˌraɪt/",
+      "adv. 竖直地",
+      "hold it upright",
+      "You can hold it upright."
+    ],
+    [
+      "landscape",
+      "/ˈlændˌskeɪp/",
+      "n. 横向模式",
+      "in landscape",
+      "Try taking one in landscape."
+    ],
+    [
+      "fit",
+      "/fɪt/",
+      "v. 容纳",
+      "fit everyone in",
+      "Can we fit everyone in?"
+    ],
+    [
+      "tap",
+      "/tæp/",
+      "v. 轻点",
+      "tap the screen",
+      "Tap the screen once."
+    ],
+    [
+      "focus",
+      "/ˈfoʊkəs/",
+      "v. 对焦",
+      "focus on a face",
+      "Tap to focus on a face."
+    ],
+    [
+      "exposure",
+      "/ɪkˈspoʊʒɚ/",
+      "n. 曝光",
+      "adjust the exposure",
+      "Adjust the exposure if the photo looks dark."
+    ]
+  ],
+  "phrases": [
+    "get everyone in the shot — 让大家都入镜 · Can we get everyone in the shot?",
+    "move in closer — 靠近一点 · Could you move in closer?",
+    "cut someone off — 把人拍残缺 · The last photo cut me off on the left.",
+    "You’re good to go. — 都准备好了。",
+    "Give it a shot. — 试试看。"
+  ],
+  "listening": {
+    "title": "VOA · Travel Company Bans Use of Cellphones, Even for Photos | Opening through the list of destinations ending in Tulum, Mexico. 5 min blind, 5 min with text, 5 min shadowing. Listen for Would you …? and be meant to …",
+    "url": "https://learningenglish.voanews.com/a/travel-company-bans-use-of-cellphones-even-for-photos/4342360.html",
+    "questions": [
+      "What does the opening question ask travelers to imagine?",
+      "What problem does the founder see with phones?",
+      "How does he want travelers to interact?",
+      "Where and when was the first trip planned?"
+    ]
+  },
+  "speaking": {
+    "task": "A customer says, “Someone always gets cut off in our family selfies. Do I have to turn my phone?” Give a 60–90 second iPhone 17 demo. Ask about the problem, show how Center Stage helps, check the edges and invite a second attempt. Record twice. Keep the second opening under ten seconds.",
+    "questions": [
+      "Who usually gets cut off?",
+      "How can the customer hold the phone?",
+      "What can the front camera do automatically?",
+      "How would you check the result together?",
+      "How would you invite the customer to try?"
+    ],
+    "patterns": [
+      "Could you show me what happens when …?",
+      "You can … without turning your phone.",
+      "This helps you …",
+      "Let’s check whether …",
+      "Want to give it a shot?"
+    ]
+  },
+  "reading": {
+    "title": "Use iPhone camera tools to set up your shot · Apple Support",
+    "url": "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/27/ios/27",
+    "range": "B1 · Manually adjust focus and exposure, including the tip. Read for 4 minutes, answer for 4 and explain the steps from memory for 2. Notice drag, touch and hold, lock and unlock.",
+    "questions": [
+      "What does the camera set automatically?",
+      "How do you change the focus point and brightness?",
+      "How do you lock and unlock the settings?",
+      "When would you want to keep the same settings for several shots?"
+    ]
+  },
+  "writing": "In 50–80 words, reply to a traveler whose family selfies leave someone out and look too dark. Explain one automatic feature of the iPhone 17 front camera and one manual adjustment. Use three target words, can + verb and without + -ing. End with an invitation to try. Write for 4 minutes and check for 1.",
+  "quiz": [
+    {
+      "q": "The camera can ___ the view.",
+      "options": [
+        "widens",
+        "widen",
+        "to widen"
+      ],
+      "answer": 1,
+      "explanation": "can 后用动词原形。"
+    },
+    {
+      "q": "Take a selfie without ___ the phone.",
+      "options": [
+        "turning",
+        "turn",
+        "to turn"
+      ],
+      "answer": 0,
+      "explanation": "介词 without 后接动名词。"
+    },
+    {
+      "q": "This feature ___ everyone fit in.",
+      "options": [
+        "help",
+        "helping",
+        "helps"
+      ],
+      "answer": 2,
+      "explanation": "单数主语搭配 helps。"
+    },
+    {
+      "q": "Could you show me where ___?",
+      "options": [
+        "should I tap",
+        "I should tap",
+        "do I tap"
+      ],
+      "answer": 1,
+      "explanation": "间接问句用陈述语序。"
+    },
+    {
+      "q": "Ready to try? Give it a ___.",
+      "options": [
+        "shot",
+        "frame",
+        "focus"
+      ],
+      "answer": 0,
+      "explanation": "Give it a shot 表示试试看。"
+    }
+  ],
+  "quote": "Want to give it a shot?"
+}
