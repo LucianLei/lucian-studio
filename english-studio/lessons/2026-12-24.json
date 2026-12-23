@@ -1,0 +1,169 @@
+{
+  "day": 9,
+  "topic": "Speaking Up Politely: One Long Demo or Two Short Ones?",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "A study at Trip.com included more than 1,600 employees. Some worked from home two days a week. They were just as productive as employees who went to the office every day. The hybrid group’s resignation rate was 33% lower.",
+    "zh": "这项研究比较了两种办公安排。混合办公组的离职率相对低了约三分之一。just as productive as 工作效率一样高，resignation rate 离职率。",
+    "source": "Stanford Report · June 12, 2024",
+    "url": "https://news.stanford.edu/stories/2024/06/hybrid-work-is-a-win-win-win-for-companies-workers",
+    "question": "What would you measure before changing a team schedule?"
+  },
+  "words": [
+    [
+      "point",
+      "/pɔɪnt/",
+      "n. 观点",
+      "a good point",
+      "That’s a good point about timing."
+    ],
+    [
+      "benefit",
+      "/ˈbenəfɪt/",
+      "n. 好处",
+      "a major benefit",
+      "One major benefit is flexibility."
+    ],
+    [
+      "drawback",
+      "/ˈdrɔˌbæk/",
+      "n. 不利之处",
+      "the main drawback",
+      "The main drawback is the extra setup time."
+    ],
+    [
+      "split",
+      "/splɪt/",
+      "v. 拆分",
+      "split A into B",
+      "Let’s split the demo into two parts."
+    ],
+    [
+      "repeat",
+      "/rɪˈpiːt/",
+      "v. 重复",
+      "repeat a demo",
+      "We could repeat the demo at noon."
+    ],
+    [
+      "instead",
+      "/ɪnˈsted/",
+      "adv. 改为",
+      "try something else instead",
+      "Could we try two shorter demos instead?"
+    ],
+    [
+      "compare",
+      "/kəmˈper/",
+      "v. 比较",
+      "compare results",
+      "Let’s compare results on Friday."
+    ],
+    [
+      "attend",
+      "/əˈtend/",
+      "v. 参加",
+      "attend a session",
+      "More people might attend a shorter session."
+    ]
+  ],
+  "phrases": [
+    "see someone’s point — 理解对方的观点 · I see your point about setup time.",
+    "be open to doing something — 愿意考虑 · Would you be open to trying this?",
+    "give something a try — 试试 · Let’s give it a try for a week.",
+    "Fair enough. — 有道理，我能理解。",
+    "I’m on board. — 我赞成这个方案。"
+  ],
+  "listening": {
+    "title": "VOA · How to Express Your Opinion in English | Agreeing & disagreeing section. Find the spoken cue “Finally, let’s talk about agreeing and disagreeing.” 5 min blind, 5 min with text, 5 min shadowing. Listen for So do I and I’m not sure …",
+    "url": "https://learningenglish.voanews.com/a/how-to-express-your-opinions-in-english/4755937.html",
+    "questions": [
+      "Which two seasons does the speaker compare?",
+      "What two activities does the speaker mention to support the first opinion?",
+      "What advice does the other speaker give about clothing?",
+      "When might a direct reply sound too strong?"
+    ]
+  },
+  "speaking": {
+    "task": "A coworker says, “Let’s run one 20-minute photo demo. We’ll only have to set up once.” You prefer repeating the same 10-minute demo twice, an hour apart. Give a 60–90 second reply. Acknowledge the benefit, explain a drawback, propose a one-week test and choose a measure. Record twice. On the second take respond to “What if people need more practice?”",
+    "questions": [
+      "Why does your coworker prefer one demo?",
+      "Who might miss it?",
+      "What would you offer instead?",
+      "How would you protect practice time?",
+      "How would you compare the two schedules?"
+    ],
+    "patterns": [
+      "I see your point about …",
+      "My only concern is that …",
+      "What if we repeated …?",
+      "We could compare …",
+      "Would you be open to trying it for a week?"
+    ]
+  },
+  "reading": {
+    "title": "Planning an event · British Council",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/reading/b1/planning-event",
+    "range": "B1 · Read the chat from Mike at 14:41 through Ed at 15:01. Spend 4 minutes tracing task swaps, 4 answering and 2 summarizing in two sentences. Notice divide up, take over, have someone in mind and emcee.",
+    "questions": [
+      "Who was originally assigned the invitations’ design?",
+      "Why does Jen offer to design the invitations?",
+      "Which task does Mike keep, and what does he ask Ed to do instead?",
+      "How would you politely turn down one task and offer another?"
+    ]
+  },
+  "writing": "Write a 50–80 word team chat reply about the photo demo. Acknowledge one benefit, name a drawback, propose repeating the same 10-minute demo twice an hour apart and describe one measure for a one-week test. Use three target words and end with Would you be open to …? Write for 4 minutes and check for 1.",
+  "quiz": [
+    {
+      "q": "Would you be open to ___ it?",
+      "options": [
+        "try",
+        "trying",
+        "tried"
+      ],
+      "answer": 1,
+      "explanation": "be open to 中的 to 是介词，后接动名词。"
+    },
+    {
+      "q": "We could ___ the same demo.",
+      "options": [
+        "repeat",
+        "to repeat",
+        "repeating"
+      ],
+      "answer": 0,
+      "explanation": "could 后用动词原形。"
+    },
+    {
+      "q": "I ___ with you about the timing.",
+      "options": [
+        "am agree",
+        "agreeing",
+        "agree"
+      ],
+      "answer": 2,
+      "explanation": "agree 是动词。"
+    },
+    {
+      "q": "Let’s run two demos instead ___ one.",
+      "options": [
+        "for",
+        "of",
+        "to"
+      ],
+      "answer": 1,
+      "explanation": "instead of 后可接名词或代词。"
+    },
+    {
+      "q": "Could you tell me when ___?",
+      "options": [
+        "the demo starts",
+        "does the demo start",
+        "starts the demo"
+      ],
+      "answer": 0,
+      "explanation": "间接问句用陈述语序。"
+    }
+  ],
+  "quote": "I see your point. Would you be open to trying something different?"
+}
