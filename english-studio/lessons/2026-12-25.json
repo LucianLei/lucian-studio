@@ -1,0 +1,169 @@
+{
+  "day": 10,
+  "topic": "Leadership Interview: How I Helped a Teammate Learn",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "Titus Roesler nearly dropped a class on signal processing at MIT. Later, he became a teaching assistant. Explaining difficult ideas to other students helped him understand the subject better, too.",
+    "zh": "一名学生一度想退课，后来成为助教。向别人解释难点也加深了他自己的理解。drop a class 退课，teaching assistant 助教。",
+    "source": "MIT News · October 22, 2025",
+    "url": "https://news.mit.edu/2025/student-becomes-teacher-titus-roesler-1022",
+    "question": "What did you understand better after teaching it to someone else?"
+  },
+  "words": [
+    [
+      "coach",
+      "/koʊtʃ/",
+      "v. 指导",
+      "coach a teammate",
+      "I coached a teammate on how to open a workshop."
+    ],
+    [
+      "struggle",
+      "/ˈstrʌɡəl/",
+      "v. 感到吃力",
+      "struggle with",
+      "She struggled with the first step."
+    ],
+    [
+      "observe",
+      "/əbˈzɝv/",
+      "v. 观察",
+      "observe a session",
+      "I observed a session before offering advice."
+    ],
+    [
+      "demonstrate",
+      "/ˈdemənˌstreɪt/",
+      "v. 示范",
+      "demonstrate a skill",
+      "I demonstrated the skill once."
+    ],
+    [
+      "guide",
+      "/ɡaɪd/",
+      "v. 引导",
+      "guide someone through",
+      "I guided him through the setup."
+    ],
+    [
+      "encourage",
+      "/ɪnˈkɝɪdʒ/",
+      "v. 鼓励",
+      "encourage someone to try",
+      "I encouraged her to try again."
+    ],
+    [
+      "confident",
+      "/ˈkɑnfədənt/",
+      "adj. 有信心的",
+      "feel confident",
+      "He felt confident enough to lead."
+    ],
+    [
+      "independently",
+      "/ˌɪndɪˈpendəntli/",
+      "adv. 独立地",
+      "work independently",
+      "She ran the next demo independently."
+    ]
+  ],
+  "phrases": [
+    "break it down — 拆解步骤 · Let’s break it down into three steps.",
+    "hold back — 克制自己 · I held back and gave her time to think.",
+    "check in with someone — 找某人了解进展 · I checked in with him the next day.",
+    "You’ve got this. — 你能行。",
+    "I’ll let you take it from here. — 接下来交给你了。"
+  ],
+  "listening": {
+    "title": "VOA · Lesson 33: Learning America’s Sport | Baseball field segment from “Come with me” until Anna explains how to win. 5 min blind, 5 min with transcript, 5 min shadowing. Listen for First, Then and Each time.",
+    "url": "https://learningenglish.voanews.com/a/lesson-33-learning-americas-sport/3555047.html",
+    "questions": [
+      "What three things does Anna say you need to play?",
+      "What does the pitcher do first?",
+      "Where does the runner go right after the batter hits the ball?",
+      "How does a team win the game?"
+    ]
+  },
+  "speaking": {
+    "task": "Tell me about a time you helped a teammate learn a new skill. Give a 60–90 second STAR answer. Describe the difficulty, your responsibility, two coaching actions and one observable result. Record twice. Add a follow-up on the second take: How did you know they could do it without you? Practice case if needed: A new presenter read every line from a script. You modeled a short opening and rehearsed with them. The next day they opened the session without notes.",
+    "questions": [
+      "What did your teammate struggle with?",
+      "What were you responsible for?",
+      "What did you demonstrate first?",
+      "When did you step back?",
+      "What could they do independently afterward?"
+    ],
+    "patterns": [
+      "A teammate was struggling with …",
+      "My job was to …",
+      "I showed them how to …",
+      "Then I encouraged them to …",
+      "By the next session, they could …"
+    ]
+  },
+  "reading": {
+    "title": "The STAR method · National Careers Service",
+    "url": "https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method",
+    "range": "B1 guided practice · Read Example 1 – leadership skills only. 4 min labeling Situation, Task, Action and Result, 4 min answering, 2 min retelling. Notice sign up for, come up with, campaign and increase.",
+    "questions": [
+      "What problem did the company want to solve?",
+      "What two actions did the candidate take?",
+      "How much did sign-ups change, and over what period?",
+      "What would you ask to learn more about the candidate’s personal contribution?"
+    ]
+  },
+  "writing": "Write a 50–80 word coaching story for an interview. Use four sentences, one per STAR step. Include two actions, three target words and a result someone could observe. Use encouraged someone to … and could + verb. Write for 4 minutes and check verbs for 1.",
+  "quiz": [
+    {
+      "q": "I encouraged him ___ again.",
+      "options": [
+        "try",
+        "to try",
+        "trying"
+      ],
+      "answer": 1,
+      "explanation": "encourage someone to do 表示鼓励某人做某事。"
+    },
+    {
+      "q": "She could ___ the demo alone.",
+      "options": [
+        "lead",
+        "led",
+        "to lead"
+      ],
+      "answer": 0,
+      "explanation": "could 后接动词原形。"
+    },
+    {
+      "q": "He struggled with ___ the session.",
+      "options": [
+        "open",
+        "to open",
+        "opening"
+      ],
+      "answer": 2,
+      "explanation": "with 是介词，后接动名词。"
+    },
+    {
+      "q": "She felt ___ after practice.",
+      "options": [
+        "confidence",
+        "confident",
+        "confidently"
+      ],
+      "answer": 1,
+      "explanation": "feel 表示感受时可接形容词。"
+    },
+    {
+      "q": "Could you tell me how ___?",
+      "options": [
+        "you helped",
+        "did you help",
+        "helped you"
+      ],
+      "answer": 0,
+      "explanation": "间接问句使用陈述语序。"
+    }
+  ],
+  "quote": "I’ll let you take it from here."
+}
