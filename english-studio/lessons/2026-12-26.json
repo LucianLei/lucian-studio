@@ -1,0 +1,169 @@
+{
+  "day": 11,
+  "topic": "Weekend Kitchen: Tell the Story of a Homemade Dessert",
+  "level": "A2–B1 · provisional",
+  "brief": {
+    "text": "On November 30, 2022, UNESCO recognized the skills and traditions behind the French baguette. Bakers use just four basic ingredients, yet each baker can make a loaf with its own character.",
+    "zh": "法国长棍面包的手工技艺与文化入选联合国教科文组织非遗名录。the skills behind 指背后的技艺，a loaf of bread 指一条面包。",
+    "source": "French Ministry of Culture · November 30, 2022 · See also UNESCO’s English heritage entry",
+    "url": "https://www.culture.gouv.fr/actualites/La-baguette-de-pain-inscrite-au-patrimoine-immateriel-de-l-Unesco",
+    "question": "What makes one person’s version of a dessert special?"
+  },
+  "words": [
+    [
+      "homemade",
+      "/ˌhoʊmˈmeɪd/",
+      "adj. 自制的",
+      "homemade cake",
+      "Want some homemade cake?"
+    ],
+    [
+      "ingredient",
+      "/ɪnˈɡriːdiənt/",
+      "n. 原料",
+      "a key ingredient",
+      "Apples are a key ingredient."
+    ],
+    [
+      "flour",
+      "/ˈflaʊɚ/",
+      "n. 面粉",
+      "a cup of flour",
+      "I measured out a cup of flour."
+    ],
+    [
+      "cinnamon",
+      "/ˈsɪnəmən/",
+      "n. 肉桂",
+      "ground cinnamon",
+      "I added a little ground cinnamon."
+    ],
+    [
+      "stir",
+      "/stɝ/",
+      "v. 搅拌",
+      "stir in the milk",
+      "I stirred in the milk."
+    ],
+    [
+      "batter",
+      "/ˈbætɚ/",
+      "n. 面糊",
+      "cake batter",
+      "The batter was thick."
+    ],
+    [
+      "moist",
+      "/mɔɪst/",
+      "adj. 湿润松软的",
+      "stay moist",
+      "The cake stayed moist overnight."
+    ],
+    [
+      "slice",
+      "/slaɪs/",
+      "n. 一片、一块",
+      "a slice of cake",
+      "I saved you a slice."
+    ]
+  ],
+  "phrases": [
+    "make something from scratch — 从基础原料做起 · I made it from scratch.",
+    "mix in — 混入 · I mixed in some apple pieces.",
+    "turn out — 结果是 · How did it turn out?",
+    "I just threw it together. — 我随手做的。",
+    "It hit the spot. — 正合我意，吃得真满足。"
+  ],
+  "listening": {
+    "title": "VOA · Lesson 36: I Can Fix This! | Opening through Anna’s first kitchen conversation with Marsha, ending at “I have a plan” after the question about ingredients. 5 min blind, 5 min with Conversation, 5 min shadowing. Listen for a couple of and please hand me.",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-36-i-can-fix-this/3568962.html",
+    "questions": [
+      "What mistake did Anna make while shopping?",
+      "Where did she put the flour, and why?",
+      "Where does Marsha find the eggs?",
+      "How do the two friends divide the work before dinner?"
+    ]
+  },
+  "speaking": {
+    "task": "A friend asks, “Did you make this yourself?” Give a 60–90 second story about a homemade dessert. Name three ingredients, explain two steps, describe the result and offer a slice. Record twice, once without notes and once answering “What would you change next time?” Use only details you remember or label the story as imaginary.",
+    "questions": [
+      "What did you make and why?",
+      "Which ingredients did you use?",
+      "What did you do first and next?",
+      "How did it smell, taste or feel?",
+      "What would you change next time?"
+    ],
+    "patterns": [
+      "I made … from scratch.",
+      "I started by …",
+      "Then I stirred in …",
+      "It turned out …",
+      "Would you like a slice?"
+    ]
+  },
+  "reading": {
+    "title": "Old-Fashioned Apple Cake with Brown Sugar Frosting · King Arthur Baking",
+    "url": "https://www.kingarthurbaking.com/recipes/old-fashioned-apple-cake-with-brown-sugar-frosting-recipe",
+    "range": "B1 guided reading · Read the introduction, time boxes and Cake ingredient list including the apple note. Skip Frosting. 4 min scan, 4 min answer, 2 min summarize. Notice hands-on time, peeled, finely chopped and coarsely.",
+    "questions": [
+      "How much hands-on time does the recipe list?",
+      "How many medium apples do you need, approximately?",
+      "What two changes give the cake more texture?",
+      "Which detail would you change in your own version, and why?"
+    ]
+  },
+  "writing": "Write a 50–80 word photo caption about a homemade dessert. Include three target words, two past-tense actions, one sensory detail and a question. Use It turned out … Write for 4 minutes, then check countable nouns and past tense for 1 minute.",
+  "quiz": [
+    {
+      "q": "I used ___ flour.",
+      "options": [
+        "a few",
+        "a little",
+        "an"
+      ],
+      "answer": 1,
+      "explanation": "flour 通常不可数，少量用 a little。"
+    },
+    {
+      "q": "I started by ___ the eggs.",
+      "options": [
+        "beating",
+        "beat",
+        "to beat"
+      ],
+      "answer": 0,
+      "explanation": "by 后接动名词。"
+    },
+    {
+      "q": "Yesterday I ___ in the milk.",
+      "options": [
+        "stir",
+        "stirring",
+        "stirred"
+      ],
+      "answer": 2,
+      "explanation": "stir 的过去式双写 r 再加 ed。"
+    },
+    {
+      "q": "The cake turned ___ great.",
+      "options": [
+        "up",
+        "out",
+        "off"
+      ],
+      "answer": 1,
+      "explanation": "turn out 表示最后结果。"
+    },
+    {
+      "q": "Would you like ___ cake?",
+      "options": [
+        "a slice of",
+        "a slice",
+        "few"
+      ],
+      "answer": 0,
+      "explanation": "a slice of cake 表示一块蛋糕。"
+    }
+  ],
+  "quote": "I just threw it together, and it turned out great!"
+}
