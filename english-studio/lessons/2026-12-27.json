@@ -1,0 +1,168 @@
+{
+  "day": 12,
+  "topic": "Sunday Review: Coach a Teammate Through a Photo Demo",
+  "level": "A2–B1 · Reading B1",
+  "brief": {
+    "text": "In 2021, Apple announced Creative Studios. Young people could learn from artists and practice creative skills with Apple devices.",
+    "zh": "文化回顾。learn from 向……学习，hands-on practice 动手练习。",
+    "source": "Apple Newsroom · June 22, 2021",
+    "url": "https://www.apple.com/newsroom/2021/06/apple-launches-today-at-apple-creative-studios/",
+    "question": "What skill would you teach in five minutes?"
+  },
+  "words": [
+    [
+      "shift",
+      "/ʃɪft/",
+      "n. 班次",
+      "early shift",
+      "I worked the early shift."
+    ],
+    [
+      "feedback",
+      "/ˈfiːdbæk/",
+      "n. 反馈（不可数）",
+      "give feedback",
+      "Could you give me some feedback?"
+    ],
+    [
+      "frame",
+      "/freɪm/",
+      "n. 画面",
+      "in the frame",
+      "Is everyone in the frame?"
+    ],
+    [
+      "focus",
+      "/ˈfoʊkəs/",
+      "v. 对焦",
+      "focus on",
+      "Tap to focus on the cake."
+    ],
+    [
+      "split",
+      "/splɪt/",
+      "v. 拆分",
+      "split into",
+      "I split the demo into two parts."
+    ],
+    [
+      "guide",
+      "/ɡaɪd/",
+      "v. 引导",
+      "guide someone through",
+      "I guided her through the steps."
+    ],
+    [
+      "encourage",
+      "/ɪnˈkɝɪdʒ/",
+      "v. 鼓励",
+      "encourage someone to try",
+      "I encouraged him to try again."
+    ],
+    [
+      "homemade",
+      "/ˌhoʊmˈmeɪd/",
+      "adj. 自制的",
+      "homemade cake",
+      "We photographed a homemade cake."
+    ]
+  ],
+  "phrases": [
+    "walk someone through something — 一步步演示 · Let me walk you through it.",
+    "take turns — 轮流 · We took turns taking photos.",
+    "turn out — 结果如何 · How did the shot turn out?",
+    "Give it a shot. — 试试看。",
+    "You’ve got this. — 你能行。"
+  ],
+  "listening": {
+    "title": "VOA Lesson 7: What Are You Doing? From Come in through Anne’s Please stop. 5 min blind, 5 with Conversation, 5 shadowing. Notice Sure thing and What are you doing?",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-7-what-are-you-doing/3240468.html",
+    "questions": [
+      "What does the boss want Anna to call her?",
+      "What does she ask Anna to do next?",
+      "What warning does she give Anna?",
+      "What is Anne doing when Anna meets her?"
+    ]
+  },
+  "speaking": {
+    "task": "Give a 90-second shift recap. Teach a teammate to photograph a homemade cake. Describe two steps, one difficulty, the result and a change for next time. Record without notes, then repeat with one correction. Use a real or imagined example.",
+    "questions": [
+      "What was the goal?",
+      "What did you demonstrate first?",
+      "What was tricky?",
+      "How did the shot turn out?",
+      "What would you change next time?"
+    ],
+    "patterns": [
+      "I started by …",
+      "I encouraged them to …",
+      "The photo turned out …",
+      "Next time, I’ll …"
+    ]
+  },
+  "reading": {
+    "title": "Apple launches Today at Apple Creative Studios to provide opportunities to young creatives",
+    "url": "https://www.apple.com/newsroom/2021/06/apple-launches-today-at-apple-creative-studios/",
+    "range": "B1. Read the first two body paragraphs starting with Los Angeles and the Beijing photo caption. Scan for 4 minutes, answer for 4, summarize for 2. Notice mentorship, nonprofit and participants.",
+    "questions": [
+      "Which two cities came first?",
+      "Who helped connect young people with artists?",
+      "What three creative fields are represented in the Beijing caption?",
+      "Which field would you choose for a workshop, and why?"
+    ]
+  },
+  "writing": "Write a 50–80 word handoff note to the next coach. Include the learner’s goal, two actions in the past, a result and a suggestion. Use three review words. Write for 4 minutes and check verbs for 1.",
+  "quiz": [
+    {
+      "q": "I started by ___ the camera.",
+      "options": [
+        "open",
+        "opening",
+        "opened"
+      ],
+      "answer": 1,
+      "explanation": "by 后用动名词。"
+    },
+    {
+      "q": "She usually ___ the first step.",
+      "options": [
+        "demonstrates",
+        "demonstrate",
+        "to demonstrate"
+      ],
+      "answer": 0,
+      "explanation": "一般现在时第三人称单数加 s。"
+    },
+    {
+      "q": "We’ll ___ again.",
+      "options": [
+        "trying",
+        "to try",
+        "try"
+      ],
+      "answer": 2,
+      "explanation": "will 后用原形。"
+    },
+    {
+      "q": "Could I get ___ feedback?",
+      "options": [
+        "a",
+        "some",
+        "a few"
+      ],
+      "answer": 1,
+      "explanation": "feedback 不可数。"
+    },
+    {
+      "q": "I encouraged him ___ a second shot.",
+      "options": [
+        "to take",
+        "taking",
+        "took"
+      ],
+      "answer": 0,
+      "explanation": "encourage someone to do something。"
+    }
+  ],
+  "quote": "Give it a shot. I’ll walk you through it."
+}
