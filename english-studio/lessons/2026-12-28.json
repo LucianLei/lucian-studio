@@ -1,0 +1,168 @@
+{
+  "day": 13,
+  "topic": "Talking About My Year: One Habit That Changed",
+  "level": "Listening A2–B1 · Speaking A2–B1 · Reading B1 · Writing A2–B1",
+  "brief": {
+    "text": "In 2023, Apple launched Journal for iPhone. The app suggests moments to write about. Even an ordinary day can give you a story to tell.",
+    "zh": "科技回顾。reflect on 回顾并思考，ordinary day 平常的一天。",
+    "source": "Apple Newsroom · December 11, 2023",
+    "url": "https://www.apple.com/ie/newsroom/2023/12/apple-launches-journal-app-a-new-app-for-reflecting-on-everyday-moments/",
+    "question": "Which ordinary moment would you save from this year?"
+  },
+  "words": [
+    [
+      "habit",
+      "/ˈhæbɪt/",
+      "n. 习惯",
+      "build a habit",
+      "I’m building a habit of reading before bed."
+    ],
+    [
+      "reflect",
+      "/rɪˈflɛkt/",
+      "v. 回顾并思考",
+      "reflect on",
+      "I took a minute to reflect on my year."
+    ],
+    [
+      "notice",
+      "/ˈnoʊtɪs/",
+      "v. 注意到",
+      "notice a change",
+      "I noticed a change in my mornings."
+    ],
+    [
+      "skip",
+      "/skɪp/",
+      "v. 跳过",
+      "skip a workout",
+      "I skipped a workout on Monday."
+    ],
+    [
+      "manage",
+      "/ˈmænɪdʒ/",
+      "v. 设法做到",
+      "manage to",
+      "I managed to read a page."
+    ],
+    [
+      "consistent",
+      "/kənˈsɪstənt/",
+      "adj. 持续稳定的",
+      "stay consistent",
+      "A reminder helps me stay consistent."
+    ],
+    [
+      "progress",
+      "/ˈprɑɡrɛs/",
+      "n. 进步（不可数）",
+      "make progress",
+      "I’ve made progress this year."
+    ],
+    [
+      "proud",
+      "/praʊd/",
+      "adj. 自豪的",
+      "proud of",
+      "I’m proud of getting back into it."
+    ]
+  ],
+  "phrases": [
+    "look back on — 回顾 · Looking back on this year, I remember one morning.",
+    "stick with — 坚持 · I stuck with it for a month.",
+    "get back on track — 回到正轨 · A friend helped me get back on track.",
+    "I’m getting the hang of it. — 我渐渐上手了。",
+    "I’ll take it! — 这结果我挺满意！"
+  ],
+  "listening": {
+    "title": "VOA Level 2 · Lesson 16: Find Your Joy! Opening conversation before Professor Bot. 5 min blind, 5 with Conversation, 5 shadowing. Listen for used to and would.",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson-16/4198066.html",
+    "questions": [
+      "How often did Kaveh visit the place when he first started working there?",
+      "What did Anna lose, and when did she last have it?",
+      "Where was the office before, and where is it now?",
+      "Why does Anna laugh about the name of the office?"
+    ]
+  },
+  "speaking": {
+    "task": "Tell a friend about one habit that changed this year. Speak for 90 seconds without a script. Include one specific day, a setback and a next step. Record twice and improve one verb in the second take.",
+    "questions": [
+      "What did you use to do?",
+      "What made you want to change?",
+      "What happened on one difficult day?",
+      "What do you do now?",
+      "What will you keep doing next year?"
+    ],
+    "patterns": [
+      "I used to …, but now I …",
+      "One morning, I managed to …",
+      "Since then, I’ve …",
+      "Next year, I’ll …"
+    ]
+  },
+  "reading": {
+    "title": "James Clear · How to Stop Procrastinating by Using the “2-Minute Rule”",
+    "url": "https://jamesclear.com/how-to-stop-procrastinating",
+    "range": "B1. Read the introduction through the five examples ending with running shoes. Scan for 4 minutes, answer for 4 and summarize for 2. Notice procrastinate, scale down and stick to.",
+    "questions": [
+      "What time limit does the author suggest for starting a habit?",
+      "How does he simplify bedtime reading?",
+      "Which two examples involve preparing equipment for exercise?",
+      "What would a two-minute version of your English routine look like?"
+    ]
+  },
+  "writing": "Write a 50–80 word journal entry about one habit. Include I used to, a dated example in the simple past, Since then, I’ve … and a next step. Use three target words. Write for 4 minutes and check verbs for 1.",
+  "quiz": [
+    {
+      "q": "I used to ___ practice.",
+      "options": [
+        "skipped",
+        "skip",
+        "skipping"
+      ],
+      "answer": 1,
+      "explanation": "used to 后接动词原形。"
+    },
+    {
+      "q": "I’m used to ___ early.",
+      "options": [
+        "getting up",
+        "get up",
+        "got up"
+      ],
+      "answer": 0,
+      "explanation": "be used to doing 表示习惯于。"
+    },
+    {
+      "q": "Last Monday I ___ for five minutes.",
+      "options": [
+        "practice",
+        "have practiced",
+        "practiced"
+      ],
+      "answer": 2,
+      "explanation": "明确的过去时间用一般过去时。"
+    },
+    {
+      "q": "My alarm ___ me up.",
+      "options": [
+        "wake",
+        "wakes",
+        "waking"
+      ],
+      "answer": 1,
+      "explanation": "单数主语一般现在时用 wakes。"
+    },
+    {
+      "q": "I’ve made ___ progress.",
+      "options": [
+        "some",
+        "a",
+        "a few"
+      ],
+      "answer": 0,
+      "explanation": "progress 是不可数名词。"
+    }
+  ],
+  "quote": "I missed a day, but I got right back on track."
+}
