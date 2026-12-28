@@ -1,0 +1,169 @@
+{
+  "day": 14,
+  "topic": "Writing My Self-Assessment: What Changed Because of My Work?",
+  "level": "Listening A2 · Speaking A2–B1 · Reading B1 · Writing A2–B1",
+  "brief": {
+    "text": "Gallup found that 80% of employees who said they had received meaningful feedback in the past week were fully engaged at work. The figure describes that group. It does not prove that feedback caused engagement.",
+    "zh": "职场研究回顾。meaningful feedback 有实际帮助的反馈，fully engaged 全身心投入工作。",
+    "source": "Gallup · January 1, 2022 · Updated January 19, 2024",
+    "url": "https://www.gallup.com/workplace/357764/manager-employee-relationship-tips.aspx",
+    "question": "What feedback helped you change one thing at work?"
+  },
+  "words": [
+    [
+      "review",
+      "/rɪˈvjuː/",
+      "n. 评估",
+      "performance review",
+      "My performance review is on Friday."
+    ],
+    [
+      "contribution",
+      "/ˌkɑːntrəˈbjuːʃən/",
+      "n. 贡献",
+      "make a contribution",
+      "What was your biggest contribution?"
+    ],
+    [
+      "identify",
+      "/aɪˈdɛntəfaɪ/",
+      "v. 找出",
+      "identify a problem",
+      "We identified a problem with the handoff."
+    ],
+    [
+      "simplify",
+      "/ˈsɪmpləfaɪ/",
+      "v. 简化",
+      "simplify a process",
+      "I simplified the closing process."
+    ],
+    [
+      "track",
+      "/træk/",
+      "v. 跟踪",
+      "track progress",
+      "We track progress every week."
+    ],
+    [
+      "evidence",
+      "/ˈɛvədəns/",
+      "n. 证据（不可数）",
+      "clear evidence",
+      "Do we have clear evidence of a change?"
+    ],
+    [
+      "impact",
+      "/ˈɪmpækt/",
+      "n. 影响",
+      "have an impact on",
+      "The checklist had an impact on our routine."
+    ],
+    [
+      "priority",
+      "/praɪˈɔːrəti/",
+      "n. 优先事项",
+      "top priority",
+      "Accuracy is our top priority."
+    ]
+  ],
+  "phrases": [
+    "take the lead on — 牵头 · I took the lead on the pilot.",
+    "work closely with — 密切合作 · I worked closely with the evening team.",
+    "cut down on — 减少 · We cut down on repeat questions.",
+    "Here’s what stood out to me. — 这一点让我印象最深。",
+    "There’s still room for improvement. — 还有改进空间。"
+  ],
+  "listening": {
+    "title": "VOA Lesson 41 · Teamwork Works Best With a Team. From the opening through Anna’s first How? before the posters. Listen blind for 5 minutes, check Conversation for 5, shadow for 5. Notice As you know and If you look at …",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-41-teamwork/3635015.html",
+    "questions": [
+      "What is Anna wondering about on her way to work?",
+      "What does Ms. Weaver first think is happening to the audience?",
+      "What does Anna notice, and what does she do?",
+      "What does Ms. Weaver still want after the correction?"
+    ]
+  },
+  "speaking": {
+    "task": "Give a 90-second quarterly review to a manager. Choose one project. Explain the problem, your role, a teammate’s role, one observed result and a next step. If evidence is missing, explain what you will track. Record twice, shortening the second version to 60 seconds.",
+    "questions": [
+      "What problem did you identify?",
+      "What did you personally change?",
+      "Who helped, and how?",
+      "What evidence do you have?",
+      "What will you track next quarter?"
+    ],
+    "patterns": [
+      "I noticed that …",
+      "My contribution was to …",
+      "I worked closely with … to …",
+      "So far, we’ve seen …",
+      "Next quarter, I’ll track …"
+    ]
+  },
+  "reading": {
+    "title": "UC Davis HR · Helpful Tips for Writing a Self-Evaluation",
+    "url": "https://www.hr.ucdavis.edu/performance-appraisals/writing-resources/ee/tips",
+    "range": "B1 with support. Read the introduction and first tip through the sentence about soft skills. Read for 4 minutes, answer for 4 and summarize in two sentences for 2. Notice accomplishments, supervisor and soft skills.",
+    "questions": [
+      "Why might it be hard to start writing?",
+      "Why might a supervisor miss details of your work?",
+      "What does the author say about soft skills and concrete contributions?",
+      "Which soft skill could you show through one action?"
+    ]
+  },
+  "writing": "Write a 50–80 word self-assessment in four sentences. Give a problem, your action with a teammate, an observed result or evidence gap, and a next step. Use three target words. Write for 4 minutes and check I versus we and verb forms for 1.",
+  "quiz": [
+    {
+      "q": "I worked closely ___ the team.",
+      "options": [
+        "to",
+        "with",
+        "at"
+      ],
+      "answer": 1,
+      "explanation": "work closely with 表示与某人密切合作。"
+    },
+    {
+      "q": "My contribution was to ___ the form.",
+      "options": [
+        "simplify",
+        "simplified",
+        "simplifying"
+      ],
+      "answer": 0,
+      "explanation": "to 后用动词原形表示具体贡献。"
+    },
+    {
+      "q": "The new tool ___ progress every day.",
+      "options": [
+        "track",
+        "tracking",
+        "tracks"
+      ],
+      "answer": 2,
+      "explanation": "单数主语的一般现在时用 tracks。"
+    },
+    {
+      "q": "We need more ___.",
+      "options": [
+        "evidences",
+        "evidence",
+        "an evidence"
+      ],
+      "answer": 1,
+      "explanation": "evidence 通常不可数。"
+    },
+    {
+      "q": "Next quarter, I’ll ___ the results.",
+      "options": [
+        "review",
+        "to review",
+        "reviewed"
+      ],
+      "answer": 0,
+      "explanation": "will 后接原形，review 在这里是动词。"
+    }
+  ],
+  "quote": "Here’s what changed and how we know."
+}
