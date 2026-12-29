@@ -1,0 +1,169 @@
+{
+  "day": 15,
+  "topic": "Explaining AirPlay: Get the Demo on the Big Screen",
+  "level": "Listening A1–A2 digits · Speaking A2–B1 · Reading B1 · Writing A2–B1",
+  "brief": {
+    "text": "On April 18, 2024, Apple announced that guests at select IHG hotels could use AirPlay on their room TVs. Guests could even practice a presentation on a bigger screen.",
+    "zh": "科技回顾。select hotels 指部分指定酒店，practice a presentation 指排练演示。",
+    "source": "Apple Newsroom · April 18, 2024",
+    "url": "https://www.apple.com/newsroom/2024/04/airplay-is-now-available-in-select-ihg-hotels-and-resorts-properties/",
+    "question": "What would you check before a live demo?"
+  },
+  "words": [
+    [
+      "device",
+      "/dɪˈvaɪs/",
+      "n. 设备",
+      "select a device",
+      "Which device should I select?"
+    ],
+    [
+      "connect",
+      "/kəˈnɛkt/",
+      "v. 连接",
+      "connect to Wi-Fi",
+      "Connect your phone to Wi-Fi."
+    ],
+    [
+      "network",
+      "/ˈnɛtwɝk/",
+      "n. 网络",
+      "the same network",
+      "Are both devices on the same network?"
+    ],
+    [
+      "mirror",
+      "/ˈmɪrɚ/",
+      "v. 镜像显示",
+      "mirror your screen",
+      "Let’s mirror your screen."
+    ],
+    [
+      "display",
+      "/dɪˈspleɪ/",
+      "n. 显示屏",
+      "external display",
+      "Check the external display."
+    ],
+    [
+      "swipe",
+      "/swaɪp/",
+      "v. 滑动",
+      "swipe down",
+      "Swipe down from the top right."
+    ],
+    [
+      "confirm",
+      "/kənˈfɝm/",
+      "v. 确认",
+      "confirm the name",
+      "Can you confirm the device name?"
+    ],
+    [
+      "delay",
+      "/dɪˈleɪ/",
+      "n. 延迟",
+      "a slight delay",
+      "There’s a slight delay."
+    ]
+  ],
+  "phrases": [
+    "show up — 出现 · Did the TV show up?",
+    "switch to — 切换到 · Let’s switch to the backup.",
+    "run through — 快速过一遍 · Let’s run through the steps.",
+    "You’re all set. — 都准备好了。",
+    "Let’s give it another shot. — 我们再试一次。"
+  ],
+  "listening": {
+    "title": "VOA Lesson 3: I’m Here! Conversation audio, from the apartment introduction through Marsha’s goodbye. Listen blind for 5 minutes and write both numbers, check the transcript for 5, shadow both calls for 5. Notice Is this …? and One more time.",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-3-i-am-here/3126527.html",
+    "questions": [
+      "Why does Anna want to reach Marsha?",
+      "What number does Anna say she wants to call?",
+      "What number does the man give, and which digits differ?",
+      "What address does Marsha give Anna?"
+    ]
+  },
+  "speaking": {
+    "task": "Guide a colleague through mirroring a recent iPad to a compatible TV for a live demo. Use the fictional names Hall 68 and Hall 86. The host confirms Hall 68. Give steps, check a test slide and explain what to do if the TV is missing. Record for 90 seconds, then repeat in 60.",
+    "questions": [
+      "What should the audience see?",
+      "Which network and device name should we check?",
+      "How do I start mirroring?",
+      "What if the TV doesn’t show up?",
+      "How will we confirm the slide is visible and stop mirroring?"
+    ],
+    "patterns": [
+      "Before we start, let’s confirm …",
+      "Swipe down from …",
+      "If it doesn’t show up, check …",
+      "Can you see the test slide?",
+      "To stop mirroring, …"
+    ]
+  },
+  "reading": {
+    "title": "Apple Support · Use AirPlay to stream video or mirror the screen of your iPhone or iPad",
+    "url": "https://support.apple.com/en-us/102661",
+    "range": "B1. Read Mirror your iPhone or iPad to a TV or Mac through Stop Mirroring. Read for 4 minutes, answer for 4 and explain the process in two sentences for 2. Notice compatible, upper-right corner and passcode.",
+    "questions": [
+      "What network condition does Apple list first?",
+      "How do you open Control Center on an iPad with iPadOS 13 or later?",
+      "Where does the code appear and where do you enter it?",
+      "When would you share only a video instead of your full screen?"
+    ]
+  },
+  "writing": "Write a 50–80 word rehearsal message. Mention the target TV, the network check, one action if the TV is missing and a request to confirm the test slide. Use three target words. Write for 4 minutes, check if and will for 1.",
+  "quiz": [
+    {
+      "q": "Connect the iPad ___ Wi-Fi.",
+      "options": [
+        "to",
+        "at",
+        "in"
+      ],
+      "answer": 0,
+      "explanation": "connect to 表示连接到。"
+    },
+    {
+      "q": "Both devices are ___ the same network.",
+      "options": [
+        "at",
+        "on",
+        "to"
+      ],
+      "answer": 1,
+      "explanation": "在同一网络上用 on。"
+    },
+    {
+      "q": "If the TV ___ show up, check Wi-Fi.",
+      "options": [
+        "don’t",
+        "isn’t",
+        "doesn’t"
+      ],
+      "answer": 2,
+      "explanation": "TV 是单数，doesn’t 后用原形。"
+    },
+    {
+      "q": "I’ll ___ the name.",
+      "options": [
+        "confirm",
+        "to confirm",
+        "confirmed"
+      ],
+      "answer": 0,
+      "explanation": "will 后用原形。"
+    },
+    {
+      "q": "The screen ___ a test slide.",
+      "options": [
+        "show",
+        "shows",
+        "showing"
+      ],
+      "answer": 1,
+      "explanation": "单数主语的一般现在时用 shows。"
+    }
+  ],
+  "quote": "Let’s make sure we’re looking at the same screen."
+}
