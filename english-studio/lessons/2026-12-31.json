@@ -1,0 +1,161 @@
+{
+  "day": 16,
+  "topic": "Live Demo or Video? Making a Case for Both",
+  "level": "A2–B1 · Reading B1",
+  "brief": {
+    "text": "In May 2017, Apple launched Today at Apple worldwide. All 495 stores took part. Together, they offered 4,000 sessions a day, from coding to drawing on an iPad.",
+    "zh": "历史回顾。take part 参与，together 合计。",
+    "source": "Apple Newsroom · May 21, 2017",
+    "url": "https://www.apple.com/newsroom/2017/05/today-at-apple-launches-worldwide/",
+    "question": "Which activity would you teach live, and why? Write two sentences."
+  },
+  "words": [
+    [
+      "live",
+      "/laɪv/",
+      "adj. 现场的",
+      "a live demo",
+      "A live demo lets people ask questions."
+    ],
+    [
+      "record",
+      "/rɪˈkɔrd/",
+      "v. 录制",
+      "record a video",
+      "Can we record a video today?"
+    ],
+    [
+      "concern",
+      "/kənˈsɝn/",
+      "n. 顾虑",
+      "raise a concern",
+      "Sam raised a concern about Wi-Fi."
+    ],
+    [
+      "reliable",
+      "/rɪˈlaɪəbəl/",
+      "adj. 可靠的",
+      "a reliable connection",
+      "We need a reliable connection."
+    ],
+    [
+      "backup",
+      "/ˈbækˌʌp/",
+      "n. 备用方案",
+      "as a backup",
+      "Keep the video as a backup."
+    ],
+    [
+      "suggest",
+      "/səɡˈdʒɛst/",
+      "v. 建议",
+      "suggest doing something",
+      "I suggest testing the screen first."
+    ],
+    [
+      "delay",
+      "/dɪˈleɪ/",
+      "n. 延误",
+      "avoid delays",
+      "Download the clip to avoid delays."
+    ],
+    [
+      "switch",
+      "/swɪtʃ/",
+      "v. 切换",
+      "switch to video",
+      "We can switch to video if the screen freezes."
+    ]
+  ],
+  "phrases": [
+    "make a case for 为…说明理由",
+    "take turns 轮流",
+    "on the spot 当场",
+    "Fair point. 有道理。",
+    "Let’s play it by ear. 到时候看情况。"
+  ],
+  "listening": {
+    "title": "VOA Lesson 41 · Teamwork Works Best With a Team. From idea posters to the end of Conversation. 5 min blind, 5 with transcript, 5 shadowing. Notice ought to and Are you sure?",
+    "url": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-41-teamwork/3635015.html",
+    "questions": [
+      "What do the posters have in common visually?",
+      "Which message does Ms. Weaver like best?",
+      "How do Bryan and Amelia react to the plan?",
+      "What does Anna ask for at the end?"
+    ]
+  },
+  "speaking": {
+    "task": "Pitch a phone photography workshop in 90 seconds. A colleague wants video only because Wi-Fi drops. Acknowledge the concern, explain your choice and give a fallback. Use concern, reliable, backup and switch.",
+    "questions": [
+      "What will customers learn?",
+      "What can they do during a live demo?",
+      "Why might your colleague prefer a video?",
+      "When exactly would you change plans?"
+    ],
+    "patterns": [
+      "I see your point about …",
+      "I’d still suggest … because …",
+      "If …, we’ll switch to …"
+    ]
+  },
+  "reading": {
+    "title": "Apple announces new Today at Apple sessions",
+    "url": "https://www.apple.com/newsroom/2019/01/apple-announces-new-today-at-apple-sessions/",
+    "range": "B1 · Read the Skills, Walks and Labs bullets in 5 minutes. Compare formats and summarize in 5 minutes. Notice techniques, surroundings and put skills to use.",
+    "questions": [
+      "Which Skills activity would help someone improve a photo they already took?",
+      "Where do Walks take place, and who guides them?",
+      "What do customers leave a Lab with?",
+      "Which format would you choose for beginners, and why?"
+    ]
+  },
+  "writing": "Write a 50–80 word team message. Address the Wi-Fi concern, recommend a format, assign a test and explain when to switch. Use suggest + -ing and if + present, will + base verb.",
+  "quiz": [
+    {
+      "q": "Please ___ the network name.",
+      "options": [
+        "confirm",
+        "agree"
+      ],
+      "answer": 0,
+      "explanation": "Confirm means check that something is correct."
+    },
+    {
+      "q": "Did you manage ___ the clip?",
+      "options": [
+        "saving",
+        "to save"
+      ],
+      "answer": 1,
+      "explanation": "Manage takes a to-infinitive."
+    },
+    {
+      "q": "One ___ of video is limited interaction.",
+      "options": [
+        "drawback",
+        "progress"
+      ],
+      "answer": 0,
+      "explanation": "A drawback is a disadvantage."
+    },
+    {
+      "q": "The app ___ offline.",
+      "options": [
+        "work",
+        "works"
+      ],
+      "answer": 1,
+      "explanation": "A singular subject takes works."
+    },
+    {
+      "q": "If it freezes, we’ll ___ to video.",
+      "options": [
+        "switch",
+        "switches"
+      ],
+      "answer": 0,
+      "explanation": "Use the base verb after will."
+    }
+  ],
+  "quote": "I see your point. What if we tried both?"
+}
