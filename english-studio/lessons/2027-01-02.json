@@ -1,0 +1,162 @@
+{
+  "day": 18,
+  "topic": "What Do Those Red Signs Mean? Explaining Spring Couplets",
+  "level": "A2–B1 · Reading B1",
+  "brief": {
+    "text": "In December 2024, UNESCO added China’s Spring Festival to its list of living cultural traditions. Think of a custom you could teach a friend in five minutes.",
+    "zh": "文化回顾。living cultural traditions 指人们至今仍在传承的文化习俗。",
+    "source": "Xinhua · December 5, 2024",
+    "url": "https://english.news.cn/20241205/4c21feb7fdf2436d836bbbac68ec0bf1/c.html",
+    "question": "Which tradition would you show a friend first, and why?"
+  },
+  "words": [
+    [
+      "tradition",
+      "/trəˈdɪʃən/",
+      "n. 传统",
+      "a family tradition",
+      "Writing these lines is a family tradition."
+    ],
+    [
+      "couplet",
+      "/ˈkʌplət/",
+      "n. 对联",
+      "a spring couplet",
+      "My uncle wrote a spring couplet."
+    ],
+    [
+      "wish",
+      "/wɪʃ/",
+      "n. 心愿，祝愿",
+      "a wish for peace",
+      "This line expresses a wish for peace."
+    ],
+    [
+      "hang",
+      "/hæŋ/",
+      "v. 悬挂",
+      "hang a lantern",
+      "We hung a lantern by the door."
+    ],
+    [
+      "decorate",
+      "/ˈdɛkəˌreɪt/",
+      "v. 装饰",
+      "decorate with",
+      "We decorate the room with flowers."
+    ],
+    [
+      "meaning",
+      "/ˈmiːnɪŋ/",
+      "n. 含义",
+      "the meaning of",
+      "What’s the meaning of this line?"
+    ],
+    [
+      "match",
+      "/mætʃ/",
+      "v. 相配，对应",
+      "match in length",
+      "The two lines match in length."
+    ],
+    [
+      "peaceful",
+      "/ˈpiːsfəl/",
+      "adj. 平静的",
+      "a peaceful year",
+      "I hope we have a peaceful year."
+    ]
+  ],
+  "phrases": [
+    "put up decorations 挂上装饰品",
+    "ring in the new year 迎接新年",
+    "pass down a tradition 传承传统",
+    "What’s the story behind it? 这背后有什么故事？",
+    "That takes me back. 这让我想起了从前。"
+  ],
+  "listening": {
+    "title": "VOA · What Is the Lunar New Year? Listen from What are some traditions around the Lunar New Year? through the Vietnam example. 5 min blind, 5 with transcript, 5 shadowing. Notice set off and take part in.",
+    "url": "https://learningenglish.voanews.com/a/what-is-the-lunar-new-year-/7480895.html/",
+    "questions": [
+      "What three things scare Nian?",
+      "What do people keep burning all night in the story?",
+      "How does the Korean ceremony end in this account?",
+      "Where do people in Vietnam place the dishes, and why?"
+    ]
+  },
+  "speaking": {
+    "task": "A visitor sees red writing by a door. Explain spring couplets in a 90-second voice message. Use tradition, couplet, wish and peaceful. Plan for 3 minutes, record and review for 7, then retell without notes for 5.",
+    "questions": [
+      "What are those red strips called?",
+      "Where do they go?",
+      "What do the two lines have in common?",
+      "What wish would you write this year, and why?"
+    ],
+    "patterns": [
+      "They’re called …",
+      "We usually put one on each side of …",
+      "The two lines …",
+      "To me, it’s a way to …"
+    ]
+  },
+  "reading": {
+    "title": "Spring Couplets · Hearst Museum, UC Berkeley",
+    "url": "https://hearstmuseum.berkeley.edu/wp-content/uploads/TeachingKit_ChineseFolkArt-1.pdf#page=23",
+    "range": "B1 · PDF page 23, first paragraph under SPRING COUPLETS. Read for 4 minutes, then answer and summarize in 6. Compare the layout with its meaning. Notice entryway, good fortune and sum up.",
+    "questions": [
+      "What kinds of buildings does the text mention?",
+      "What must match besides the length of the lines?",
+      "What does the piece above the door do?",
+      "Which four Chinese characters would you choose for the top, and how would you explain them in English?"
+    ]
+  },
+  "writing": "Write a 50–80 word caption for a photo of a decorated doorway. Describe one detail, explain a wish and add a memory. Use usually + present and last year + past. Include three lesson words.",
+  "quiz": [
+    {
+      "q": "I practice ___ the tradition.",
+      "options": [
+        "explaining",
+        "to explain"
+      ],
+      "answer": 0,
+      "explanation": "Practice takes an -ing form."
+    },
+    {
+      "q": "Can you ___ the photo on screen?",
+      "options": [
+        "delay",
+        "display"
+      ],
+      "answer": 1,
+      "explanation": "Display means show."
+    },
+    {
+      "q": "We shared a ___ of cake.",
+      "options": [
+        "slice",
+        "flour"
+      ],
+      "answer": 0,
+      "explanation": "A slice is a cut piece."
+    },
+    {
+      "q": "That photo reminds me ___ home.",
+      "options": [
+        "about",
+        "of"
+      ],
+      "answer": 1,
+      "explanation": "Remind someone of something evokes a memory."
+    },
+    {
+      "q": "Last year we ___ a lantern.",
+      "options": [
+        "hang",
+        "hung"
+      ],
+      "answer": 1,
+      "explanation": "Use hung for an object in the past."
+    }
+  ],
+  "quote": "What’s the story behind it?"
+}
