@@ -1,0 +1,162 @@
+{
+  "day": 17,
+  "topic": "One Goal, One Clear Ask: A Quarterly Check-In",
+  "level": "A2–B1 · Reading B1",
+  "brief": {
+    "text": "In a March 2026 update, Apple described how its academy in Detroit helps small and midsize manufacturers. Teams get hands-on training in AI and automation so they can try new tools at work.",
+    "zh": "案例回顾。hands-on training 实操培训，midsize 中型的。",
+    "source": "Apple Newsroom · March 26, 2026",
+    "url": "https://www.apple.com/newsroom/2026/03/apple-adds-new-partners-to-its-american-manufacturing-program/",
+    "question": "What would you let a new teammate try on day one?"
+  },
+  "words": [
+    [
+      "quarter",
+      "/ˈkwɔrtɚ/",
+      "n. 季度",
+      "this quarter",
+      "This quarter, I’ll coach two teammates."
+    ],
+    [
+      "goal",
+      "/ɡoʊl/",
+      "n. 目标",
+      "set a goal",
+      "Let’s set a goal for January."
+    ],
+    [
+      "lead",
+      "/liːd/",
+      "v. 主持，带领",
+      "lead a session",
+      "Can you lead the next session?"
+    ],
+    [
+      "practice",
+      "/ˈpræktɪs/",
+      "v. 练习",
+      "practice doing something",
+      "I’ll practice giving clear instructions."
+    ],
+    [
+      "measure",
+      "/ˈmɛʒɚ/",
+      "v. 衡量",
+      "measure progress",
+      "How will we measure progress?"
+    ],
+    [
+      "feedback",
+      "/ˈfiːdˌbæk/",
+      "n. 反馈（不可数）",
+      "ask for feedback",
+      "I’ll ask for feedback after each demo."
+    ],
+    [
+      "support",
+      "/səˈpɔrt/",
+      "n. 支持",
+      "need support",
+      "What support do you need?"
+    ],
+    [
+      "schedule",
+      "/ˈskɛdʒuːl/",
+      "v. 安排",
+      "schedule a check-in",
+      "Could we schedule a check-in for Friday?"
+    ]
+  ],
+  "phrases": [
+    "take up a hobby 开始一项爱好",
+    "give up a habit 戒掉习惯",
+    "follow up with someone 跟进联系某人",
+    "Can I run something by you? 想听听你的意见，可以吗？",
+    "I’m on it. 我来处理。"
+  ],
+  "listening": {
+    "title": "VOA · Grammar for Making New Year’s Resolutions. Opening through the sweet snack line. 5 min blind, 5 with transcript, 5 shadowing. Listen for I plan to and How about you?",
+    "url": "https://learningenglish.voanews.com/a/grammar-for-making-new-year-s-resolutions/5226829.html",
+    "questions": [
+      "Where did Jonathan celebrate, and what did he watch?",
+      "How did he feel about the crowd and the experience overall?",
+      "What activity will he start, and when?",
+      "How does Jill’s January plan differ from her plan for the rest of the year?"
+    ]
+  },
+  "speaking": {
+    "task": "Give a 90-second update to your manager. Help two new teammates lead a five-minute demo independently by the end of January. Use goal, practice, measure and feedback. Rehearse for 4 minutes, speak and review for 6, retry without notes for 5.",
+    "questions": [
+      "What is your goal this quarter?",
+      "What will each teammate practice this week?",
+      "How will you know they can do it independently?",
+      "What specific support do you need from me?"
+    ],
+    "patterns": [
+      "By the end of January, I’d like both teammates to …",
+      "I plan to … twice a week.",
+      "I’ll measure progress by …",
+      "Could you watch … and give me feedback on …?"
+    ]
+  },
+  "reading": {
+    "title": "Set Career Goals · CareerOneStop",
+    "url": "https://cloudfront.careeronestop.org/ExploreCareers/Plan/set-goals.aspx",
+    "range": "B1 · Read the introduction and four typical career goals in 5 minutes. Spend 5 minutes comparing options and summarizing in two sentences. Notice certification, earnings and professional association.",
+    "questions": [
+      "Name two ways to build professional knowledge.",
+      "How can being underpaid affect work?",
+      "What is one way to meet people in your field?",
+      "Which of the four goals would help a new team leader most, and why?"
+    ]
+  },
+  "writing": "Write a 50–80 word follow-up to your manager. Include a deadline, a weekly action, a sign of independent performance and a specific request. Use plan to + verb and practice + -ing.",
+  "quiz": [
+    {
+      "q": "I suggest ___ a backup.",
+      "options": [
+        "preparing",
+        "to prepare"
+      ],
+      "answer": 0,
+      "explanation": "Suggest takes an -ing form here."
+    },
+    {
+      "q": "Which is evidence of progress?",
+      "options": [
+        "I hope it helps.",
+        "Both trainees led a demo without prompts."
+      ],
+      "answer": 1,
+      "explanation": "An observed action provides evidence."
+    },
+    {
+      "q": "She can lead the session ___.",
+      "options": [
+        "independent",
+        "independently"
+      ],
+      "answer": 1,
+      "explanation": "An adverb describes how she leads."
+    },
+    {
+      "q": "Who ___ the session yesterday?",
+      "options": [
+        "led",
+        "lead"
+      ],
+      "answer": 0,
+      "explanation": "Led is the past tense of lead."
+    },
+    {
+      "q": "My teammate will ___ twice.",
+      "options": [
+        "to practice",
+        "practice"
+      ],
+      "answer": 1,
+      "explanation": "Use the base verb after will."
+    }
+  ],
+  "quote": "Can I run something by you?"
+}
